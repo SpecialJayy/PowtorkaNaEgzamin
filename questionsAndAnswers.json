@@ -1,471 +1,332 @@
 [
   {
-    "question": "Jaką klasę metod programowania reprezentuje algorytm Huffmana?",
+    "question": "Jaka tkanka mięśniowa działa w sposób zależny od naszej woli?",
     "image": "",
     "answers": [
-      { "text": "Algorytmy z nawrotami (Backtracking)", "correct": false },
-      { "text": "Algorytmy zachłanne (Greedy)", "correct": true },
-      { "text": "Programowanie dynamiczne (DP)", "correct": false },
-      { "text": "Dziel i zwyciężaj (Divide and Conquer)", "correct": false }
+      {
+        "text": "Poprzecznie prążkowana szkieletowa",
+        "correct": true
+      },
+      {
+        "text": "Gładka",
+        "correct": false
+      },
+      {
+        "text": "Sercowa",
+        "correct": false
+      },
+      {
+        "text": "Siatkowata",
+        "correct": false
+      }
     ]
   },
   {
-    "question": "Na jakie pytanie odpowiadają liczby Stirlinga II rodzaju w kombinatoryce?",
+    "question": "Co jest podstawową jednostką kurczliwą (morfologiczno-czynnościową) miofibryli?",
     "image": "",
     "answers": [
-      { "text": "Na ile sposobów można podzielić zbiór n-elementowy na dokładnie k niepustych podzbiorów.", "correct": true },
-      { "text": "Na ile sposobów można posortować zbiór leksykograficznie.", "correct": false },
-      { "text": "Na ile wszystkich możliwych sposobów można podzielić zbiór na dowolną liczbę podzbiorów (to liczba Bella).", "correct": false },
-      { "text": "Ile jest unikalnych permutacji w zbiorze.", "correct": false }
+      {
+        "text": "Sarkomer",
+        "correct": true
+      },
+      {
+        "text": "Sarkolema",
+        "correct": false
+      },
+      {
+        "text": "Miofibryla",
+        "correct": false
+      },
+      {
+        "text": "Motoneuron",
+        "correct": false
+      }
     ]
   },
   {
-    "question": "Jaka jest główna różnica między Stosem (strukturą danych) a Call Stackiem (stosem wywołań)?",
+    "question": "Które receptory reagują przede wszystkim na siłę skurczu włókien mięśniowych?",
     "image": "",
     "answers": [
-      { "text": "Nie ma żadnej różnicy, to to samo pojęcie.", "correct": false },
-      { "text": "Stos alokuje dane na dysku twardym, a Call Stack w pamięci RAM.", "correct": false },
-      { "text": "Stos działa jako FIFO, a Call Stack jako LIFO.", "correct": false },
-      { "text": "Stos tworzymy i zarządzamy nim ręcznie (często na stercie), a Call Stackiem zarządza automatycznie środowisko/kompilator.", "correct": true }
+      {
+        "text": "Receptory ścięgniste (ciałka Golgiego)",
+        "correct": true
+      },
+      {
+        "text": "Wrzeciona mięśniowe",
+        "correct": false
+      },
+      {
+        "text": "Nocyceptory",
+        "correct": false
+      },
+      {
+        "text": "Receptory metaboliczne",
+        "correct": false
+      }
     ]
   },
   {
-    "question": "Dlaczego naiwna rekurencja drzewiasta jest skrajnie nieefektywna w porównaniu do Programowania Dynamicznego (DP)?",
+    "question": "Z jakim białkiem łączą się jony wapnia w mechanizmie skurczu mięśnia, aby odsłonić miejsca aktywne?",
     "image": "",
     "answers": [
-      { "text": "Ponieważ rekurencja drzewiasta zajmuje więcej miejsca na stercie.", "correct": false },
-      { "text": "Ponieważ nie korzysta z pamięci podręcznej (memoizacji) i powiela identyczne obliczenia wielokrotnie.", "correct": true },
-      { "text": "Ponieważ wymusza użycie algorytmów zachłannych.", "correct": false },
-      { "text": "Ponieważ drzewa binarne są zawsze niezbalansowane.", "correct": false }
+      {
+        "text": "Z troponiną",
+        "correct": true
+      },
+      {
+        "text": "Z miozyną",
+        "correct": false
+      },
+      {
+        "text": "Z tropomiozyną",
+        "correct": false
+      },
+      {
+        "text": "Z aktyną",
+        "correct": false
+      }
     ]
   },
   {
-    "question": "Jakie wartości rozmiaru macierzy N są dopuszczalne w algorytmie generacji grafów R-MAT?",
+    "question": "Czym charakteryzują się włókna mięśniowe czerwone (typu I)?",
     "image": "",
     "answers": [
-      { "text": "Tylko potęgi liczby 2 (np. 2, 4, 8, 16).", "correct": true },
-      { "text": "Tylko liczby pierwsze.", "correct": false },
-      { "text": "Dowolne liczby całkowite dodatnie.", "correct": false },
-      { "text": "Tylko liczby podzielne przez 10.", "correct": false }
+      {
+        "text": "Metabolizmem tlenowym i dużą odpornością na zmęczenie",
+        "correct": true
+      },
+      {
+        "text": "Metabolizmem beztlenowym i małą odpornością na zmęczenie",
+        "correct": false
+      },
+      {
+        "text": "Dużą siłą skurczu i krótkim czasem rozkurczu",
+        "correct": false
+      },
+      {
+        "text": "Przewagą glikolizy i małą kapilaryzacją",
+        "correct": false
+      }
     ]
   },
   {
-    "question": "Co dokładnie oznacza symbol Θ (Big Theta) w notacji asymptotycznej?",
+    "question": "Z czego składa się jednostka motoryczna?",
     "image": "",
     "answers": [
-      { "text": "Przypadek średni dla losowych danych wejściowych.", "correct": false },
-      { "text": "Przypadek optymistyczny działania algorytmu.", "correct": false },
-      { "text": "Dokładne oszacowanie – złożoność jest ograniczona taką samą funkcją zarówno z góry, jak i z dołu.", "correct": true },
-      { "text": "Asymptotyczną granicę górną (sufit).", "correct": false }
+      {
+        "text": "Z jednego motoneuronu i wszystkich unerwianych przez niego miocytów",
+        "correct": true
+      },
+      {
+        "text": "Z jednego miocytu i wielu unerwiających go motoneuronów",
+        "correct": false
+      },
+      {
+        "text": "Z samych włókien szybko- i wolnokurczliwych",
+        "correct": false
+      },
+      {
+        "text": "Z pęczka włókien mięśniowych oraz naczyń krwionośnych",
+        "correct": false
+      }
     ]
   },
   {
-    "question": "Jeśli komputer przyspieszy K-krotnie, jak zmieni się maksymalny rozmiar rozwiązywanego problemu N dla algorytmu o złożoności O(log N)?",
+    "question": "Który proces resyntezy ATP dominuje w pierwszych 10 sekundach wysiłku o maksymalnej intensywności?",
     "image": "",
     "answers": [
-      { "text": "Rozmiar problemu powiększy się o K.", "correct": false },
-      { "text": "Nowy rozmiar to stary rozmiar podniesiony do potęgi K (N^K).", "correct": true },
-      { "text": "Rozmiar problemu pomnoży się razy K.", "correct": false },
-      { "text": "Nowy rozmiar wzrośnie 2^K razy.", "correct": false }
+      {
+        "text": "System fosfagenowy (z udziałem fosfokreatyny)",
+        "correct": true
+      },
+      {
+        "text": "Glikoliza tlenowa",
+        "correct": false
+      },
+      {
+        "text": "Utlenianie kwasów tłuszczowych",
+        "correct": false
+      },
+      {
+        "text": "Glikoliza beztlenowa (kwasomlekowa)",
+        "correct": false
+      }
     ]
   },
   {
-    "question": "Jaka jest kluczowa przewaga algorytmów FPTAS nad PTAS w optymalizacji?",
+    "question": "Czym jest próg mleczanowy (LT)?",
     "image": "",
     "answers": [
-      { "text": "PTAS działa zawsze na grafach, a FPTAS na tablicach.", "correct": false },
-      { "text": "PTAS znajduje globalne optimum, a FPTAS tylko lokalne.", "correct": false },
-      { "text": "FPTAS nie używa pamięci RAM, działa całkowicie na procesorze.", "correct": false },
-      { "text": "FPTAS jest wielomianowy zarówno względem rozmiaru danych n, jak i odwrotności błędu (1/ε).", "correct": true }
+      {
+        "text": "Intensywnością wysiłku, po przekroczeniu której stężenie mleczanu we krwi systematycznie wzrasta",
+        "correct": true
+      },
+      {
+        "text": "Momentem, w którym organizm całkowicie przestaje korzystać z procesów tlenowych",
+        "correct": false
+      },
+      {
+        "text": "Wyłącznie spoczynkowym stężeniem mleczanu we krwi",
+        "correct": false
+      },
+      {
+        "text": "Punktem, w którym mleczan przekształca się w glikogen w mięśniach",
+        "correct": false
+      }
     ]
   },
   {
-    "question": "Zgodnie z zasadami Clean Code (Wujek Bob) oraz standardami NASA (JPL), jak długa powinna być funkcja w kodzie?",
+    "question": "Jak nazywa się skurcz, w którym przyczepy mięśnia oddalają się od siebie, a mięsień ulega wydłużeniu?",
     "image": "",
     "answers": [
-      { "text": "Minimum 100 linii, by uniknąć zbyt wielu plików.", "correct": false },
-      { "text": "Idealnie do 20 linii (Clean Code) lub max 60 linii, by zmieścić się na kartce A4 (NASA).", "correct": true },
-      { "text": "Tylko i wyłącznie 1 linijka kodu.", "correct": false },
-      { "text": "Nie ma to znaczenia, liczy się tylko zasada DRY.", "correct": false }
+      {
+        "text": "Ekscentryczny",
+        "correct": true
+      },
+      {
+        "text": "Koncentryczny",
+        "correct": false
+      },
+      {
+        "text": "Izometryczny",
+        "correct": false
+      },
+      {
+        "text": "Auksotoniczny",
+        "correct": false
+      }
     ]
   },
   {
-    "question": "Do jakiego klasycznego zagadnienia optymalizacyjnego (DP) można sprowadzić decyzyjny problem PARTITION?",
+    "question": "Jak wpływa wstępne rozciągnięcie mięśnia (o ok. 20%) przed jego skurczem?",
     "image": "",
     "answers": [
-      { "text": "Do dyskretnego problemu plecakowego (0/1 Knapsack).", "correct": true },
-      { "text": "Do algorytmu Dijkstry.", "correct": false },
-      { "text": "Do problemu najdłuższego wspólnego podciągu (LCS).", "correct": false },
-      { "text": "Do sortowania topologicznego.", "correct": false }
+      {
+        "text": "Zwiększa generowaną siłę skurczu (optymalna liczba mostków i zmagazynowana energia sprężysta)",
+        "correct": true
+      },
+      {
+        "text": "Zmniejsza generowaną siłę skurczu",
+        "correct": false
+      },
+      {
+        "text": "Nie ma wpływu na siłę skurczu",
+        "correct": false
+      },
+      {
+        "text": "Powoduje natychmiastowe zerwanie włókien mięśniowych",
+        "correct": false
+      }
     ]
   },
   {
-    "question": "Jaką funkcję pełni 'Lista Tabu' w algorytmach heurystycznych (np. przy Problemie Komiwojażera)?",
+    "question": "Które białka osocza odpowiadają w głównej mierze za utrzymanie ciśnienia onkotycznego (przyciąganie wody)?",
     "image": "",
     "answers": [
-      { "text": "Resetuje całkowicie algorytm po znalezieniu błędu.", "correct": false },
-      { "text": "Banuje wykonane ruchy na kilka iteracji, pozwalając algorytmowi wyjść z optimum lokalnego i uniknąć pętli.", "correct": true },
-      { "text": "Służy do zapisywania tylko najlepszych znalezionych tras.", "correct": false },
-      { "text": "Przyspiesza mnożenie macierzy.", "correct": false }
+      {
+        "text": "Albuminy",
+        "correct": true
+      },
+      {
+        "text": "Globuliny alfa i beta",
+        "correct": false
+      },
+      {
+        "text": "Gamma-globuliny (immunoglobuliny)",
+        "correct": false
+      },
+      {
+        "text": "Fibrynogen",
+        "correct": false
+      }
     ]
   },
   {
-    "question": "Która zasada musi być bezwzględnie zachowana w strukturze drzewa Max-Heap?",
+    "question": "W jakim roztworze krwinka czerwona ulega pęcznieniu i może pęknąć (ulec hemolizie)?",
     "image": "",
     "answers": [
-      { "text": "Lewe dziecko musi być mniejsze, a prawe większe od rodzica.", "correct": false },
-      { "text": "Każdy węzeł może mieć maksymalnie 3 dzieci.", "correct": false },
-      { "text": "Wartość każdego węzła (rodzica) musi być większa lub równa wartościom jego potomków.", "correct": true },
-      { "text": "Drzewo nie może mieć więcej niż 5 poziomów głębokości.", "correct": false }
+      {
+        "text": "W roztworze silnie hipotonicznym",
+        "correct": true
+      },
+      {
+        "text": "W roztworze hipertonicznym",
+        "correct": false
+      },
+      {
+        "text": "W roztworze izotonicznym",
+        "correct": false
+      },
+      {
+        "text": "W 0,9% roztworze NaCl",
+        "correct": false
+      }
     ]
   },
   {
-    "question": "Rozwiązując układ T(n) = 2T(n/2) + n^2 metodą iteracyjną lub z tw. o rekurencji uniwersalnej, jaką złożoność asymptotyczną otrzymamy?",
+    "question": "Co to jest hiperwolemia, występująca jako efekt regularnego treningu fizycznego?",
     "image": "",
     "answers": [
-      { "text": "O(n^2)", "correct": true },
-      { "text": "O(n log n)", "correct": false },
-      { "text": "O(n^2 log n)", "correct": false },
-      { "text": "O(n^3)", "correct": false }
+      {
+        "text": "Zwiększenie objętości osocza i całkowitej objętości krwi",
+        "correct": true
+      },
+      {
+        "text": "Spadek całkowitej objętości krwi pod wpływem pocenia",
+        "correct": false
+      },
+      {
+        "text": "Zmniejszenie liczby krążących erytrocytów",
+        "correct": false
+      },
+      {
+        "text": "Hemokoncentracja i zagęszczenie krwi",
+        "correct": false
+      }
     ]
   },
   {
-    "question": "Jaką znaną metodę programowania reprezentuje algorytm Huffmana?",
+    "question": "Kiedy przypada szczyt zespołu opóźnionego bólu mięśniowego (DOMS)?",
     "image": "",
     "answers": [
-      { "text": "Metodę zachłanną (algorytm zachłanny)", "correct": true },
-      { "text": "Programowanie dynamiczne", "correct": false },
-      { "text": "Dziel i zwyciężaj", "correct": false },
-      { "text": "Algorytm z nawrotami (backtracking)", "correct": false }
+      {
+        "text": "24-48 godzin po wysiłku",
+        "correct": true
+      },
+      {
+        "text": "W trakcie trwania wysiłku",
+        "correct": false
+      },
+      {
+        "text": "Natychmiast po zakończeniu treningu do 2 godzin",
+        "correct": false
+      },
+      {
+        "text": "Dokładnie po 7 dniach od treningu",
+        "correct": false
+      }
     ]
   },
   {
-    "question": "Jaka jest złożoność pamięciowa algorytmu sortowania przez kopcowanie (Heapsort)?",
+    "question": "Jakie warunki zmniejszają powinowactwo hemoglobiny do tlenu, ułatwiając jego oddawanie w tkankach (efekt Bohra)?",
     "image": "",
     "answers": [
-      { "text": "O(1)", "correct": true },
-      { "text": "O(n)", "correct": false },
-      { "text": "O(log n)", "correct": false },
-      { "text": "O(n log n)", "correct": false }
-    ]
-  },
-  {
-    "question": "Do jakiej złożoności czasowej może zdegenerować się w najgorszym przypadku algorytm Quick Sort?",
-    "image": "",
-    "answers": [
-      { "text": "O(n^2)", "correct": true },
-      { "text": "O(n log n)", "correct": false },
-      { "text": "O(n^3)", "correct": false },
-      { "text": "O(2^n)", "correct": false }
-    ]
-  },
-  {
-    "question": "Dlaczego jawna implementacja stosu jako struktury danych pomaga zapobiec błędowi 'Stack Overflow'?",
-    "image": "",
-    "answers": [
-      { "text": "Przenosi pamięć ze sztywnego stosu systemowego (Call Stack) na stertę (Heap)", "correct": true },
-      { "text": "Zwiększa rozmiar Call Stacka z poziomu kodu aplikacji", "correct": false },
-      { "text": "Automatycznie kompresuje dane wejściowe algorytmem Huffmana", "correct": false },
-      { "text": "Zmienia sposób działania pamięci podręcznej procesora (Cache)", "correct": false }
-    ]
-  },
-  {
-    "question": "Które z poniższych uporządkowań złożoności asymptotycznych (od najwolniej do najszybciej rosnących) jest poprawne?",
-    "image": "",
-    "answers": [
-      { "text": "O(1), O(log n), O(n), O(n log n), O(n^2)", "correct": true },
-      { "text": "O(1), O(n), O(log n), O(n log n), O(n^2)", "correct": false },
-      { "text": "O(log n), O(1), O(n log n), O(n), O(n^2)", "correct": false },
-      { "text": "O(1), O(log n), O(n^2), O(n), O(n log n)", "correct": false }
-    ]
-  },
-  {
-    "question": "Złożoność czasowa rzędu O(n!) to algorytm działający w czasie:",
-    "image": "",
-    "answers": [
-      { "text": "Silni (najgorsza z wymienionych)", "correct": true },
-      { "text": "Wykładniczym", "correct": false },
-      { "text": "Wielomianowym", "correct": false },
-      { "text": "Liniowym", "correct": false }
-    ]
-  },
-  {
-    "question": "We wzorze na Liniową Metodę Kongruencyjną X_{n+1} = (a * X_n + c) mod m, co oznacza zmienna 'a'?",
-    "image": "",
-    "answers": [
-      { "text": "Mnożnik (multiplier)", "correct": true },
-      { "text": "Przyrost (increment)", "correct": false },
-      { "text": "Moduł (modulus)", "correct": false },
-      { "text": "Ziarno (seed)", "correct": false }
-    ]
-  },
-  {
-    "question": "Aby generator LCG wygenerował wszystkie liczby z pełnego cyklu 'm' bez przedwczesnego powtarzania, jakie warunki muszą być m.in. spełnione?",
-    "image": "",
-    "answers": [
-      { "text": "'c' i 'm' muszą być względnie pierwsze", "correct": true },
-      { "text": "'a' i 'c' muszą być wielokrotnością 4", "correct": false },
-      { "text": "'m' musi być liczbą pierwszą", "correct": false },
-      { "text": "'a' musi być równe 'c'", "correct": false }
-    ]
-  },
-  {
-    "question": "Gdy zoptymalizujemy sortowanie bąbelkowe (Bubble Sort) o flagę sprawdzającą, czy wystąpiła jakakolwiek zamiana, jaka będzie jego złożoność w wariancie optymistycznym (tablica posortowana)?",
-    "image": "",
-    "answers": [
-      { "text": "O(n)", "correct": true },
-      { "text": "O(1)", "correct": false },
-      { "text": "O(n log n)", "correct": false },
-      { "text": "O(n^2)", "correct": false }
-    ]
-  },
-{
-    "question": "Rozwiązując układ T(n) = 8*T(n/2) + n^2 z wykorzystaniem twierdzenia o rekurencji uniwersalnej, jaką złożoność asymptotyczną otrzymamy? [cite: 180, 182, 184]",
-    "image": "",
-    "answers": [
-      { "text": "O(n^2)", "correct": false },
-      { "text": "O(n^3)", "correct": true },
-      { "text": "O(n^2 log n)", "correct": false },
-      { "text": "O(8^n)", "correct": false }
-    ]
-  },
-  {
-    "question": "Dlaczego naiwna wersja rekurencyjna bez zapamiętywania wyników przy obliczaniu współczynników dwumianowych jest nieefektywna? [cite: 11, 18]",
-    "image": "",
-    "answers": [
-      { "text": "Wymaga sortowania danych wejściowych przed uruchomieniem", "correct": false },
-      { "text": "Tworzy cykle nieskończone w grafie wywołań", "correct": false },
-      { "text": "Złożoność pamięciowa rośnie wykładniczo z powodu zbyt głębokiego stosu", "correct": false },
-      { "text": "Wielokrotnie rozwiązuje te same nakładające się podproblemy", "correct": true }
-    ]
-  },
-  {
-    "question": "Zgodnie z definicją asymptotycznie dokładnego oszacowania, co musi zachodzić, aby algorytm posiadał złożoność Theta(f(n))? [cite: 203]",
-    "image": "",
-    "answers": [
-      { "text": "Złożoność zależy wyłącznie od początkowego ułożenia danych", "correct": false },
-      { "text": "Musi zachodzić nierówność O(f(n)) != Omega(f(n))", "correct": false },
-      { "text": "Funkcja złożoności musi być ograniczona tylko z góry", "correct": false },
-      { "text": "Musi zachodzić równość O(f(n)) = Omega(f(n))", "correct": true }
-    ]
-  },
-  {
-    "question": "Który z poniższych ciągów funkcji jest poprawnie uporządkowany rosnąco według rzędu wielkości? [cite: 189, 190]",
-    "image": "",
-    "answers": [
-      { "text": "sqrt(n), log(n^4), 3^n, 2^(2n), n!", "correct": false },
-      { "text": "log(n^4), sqrt(n), 3^n, 2^(2n), n!", "correct": true },
-      { "text": "log(n^4), sqrt(n), 2^(2n), 3^n, n!", "correct": false },
-      { "text": "sqrt(n), 3^n, log(n^4), n!, 2^(2n)", "correct": false }
-    ]
-  },
-  {
-    "question": "Jaki wpływ ma obniżanie temperatury na działanie algorytmu symulowanego wyżarzania? [cite: 94, 103]",
-    "image": "",
-    "answers": [
-      { "text": "Algorytm staje się zachłanny i drastycznie spada szansa na akceptację gorszych rozwiązań", "correct": true },
-      { "text": "Zwiększa się prawdopodobieństwo wyjścia z optimum lokalnego", "correct": false },
-      { "text": "Algorytm częściej eksploruje nowe, suboptymalne rozwiązania", "correct": false },
-      { "text": "Złożoność pamięciowa algorytmu maleje proporcjonalnie do temperatury", "correct": false }
-    ]
-  },
-  {
-    "question": "Jakie jest główne zadanie funkcji przystosowania w algorytmie ewolucyjnym dla problemu kolorowania grafu? [cite: 117]",
-    "image": "",
-    "answers": [
-      { "text": "Zmienianie kolorów wybranych wierzchołków", "correct": false },
-      { "text": "Wymiana fragmentów rozwiązań między dwoma osobnikami", "correct": false },
-      { "text": "Ocena jakości osobnika, np. na podstawie liczby konfliktów barw na krawędziach", "correct": true },
-      { "text": "Gwarantowanie wyjścia z optimum lokalnego", "correct": false }
-    ]
-  },
-  {
-    "question": "W dyskretnym problemie plecakowym 0-1 odtwarzanie składu optymalnego plecaka (backtracking) opiera się na: [cite: 46, 53]",
-    "image": "",
-    "answers": [
-      { "text": "Wybieraniu najlżejszych przedmiotów aż do wyczerpania pojemności", "correct": false },
-      { "text": "Sprawdzaniu, czy wartość w danej komórce tablicy różni się od wartości w wierszu powyżej", "correct": true },
-      { "text": "Dzieleniu wartości przedmiotów przez ich wagę", "correct": false },
-      { "text": "Akceptowaniu gorszych rozwiązań z pewnym prawdopodobieństwem", "correct": false }
-    ]
-  },
-  {
-    "question": "Jaką regułę stosuje algorytm zachłanny podczas budowania optymalnego drzewa dla kodu Huffmana? [cite: 36, 38]",
-    "image": "",
-    "answers": [
-      { "text": "Zawsze łączy węzły o największej częstości występowania", "correct": false },
-      { "text": "Dzieli zbiór znaków na dwie równe połowy", "correct": false },
-      { "text": "W każdym kroku łączy dwa węzły/poddrzewa o najmniejszej sumarycznej wadze", "correct": true },
-      { "text": "Koduje znaki alfabetycznie przy pomocy stałej liczby bitów", "correct": false }
-    ]
-  },
-  {
-    "question": "Co mówi prawo Amdahla o maksymalnym przyspieszeniu programu równoległego? [cite: 131, 132]",
-    "image": "",
-    "answers": [
-      { "text": "Przyspieszenie jest zawsze równe liczbie użytych procesorów", "correct": false },
-      { "text": "Przyspieszenie nigdy nie będzie większe niż odwrotność ułamka części sekwencyjnej programu", "correct": true },
-      { "text": "Przyspieszenie zależy tylko i wyłącznie od prędkości komunikacji między wątkami", "correct": false },
-      { "text": "Efektywność programu zawsze rośnie wraz z liczbą rdzeni", "correct": false }
-    ]
-  },
-  {
-    "question": "Aby generator liczb pseudolosowych oparty na metodzie addytywnej (np. z opóźnieniami j=2, k=5) zaczął działać, ile co najmniej początkowych elementów (ziaren) musi posiadać? [cite: 192]",
-    "image": "",
-    "answers": [
-      { "text": "1", "correct": false },
-      { "text": "2", "correct": false },
-      { "text": "5", "correct": true },
-      { "text": "8", "correct": false }
-    ]
-  },{
-    "question": "Mamy permutację S=(1,2,3,4,5) z kosztem f(S)=30. Dostępne ruchy to zamiany sąsiadów: (1,2)->28, (2,3)->25, (3,4)->27, (4,5)->29. Jaki ruch wybierze algorytm w pierwszym kroku przy szukaniu minimum?",
-    "image": "",
-    "answers": [
-      { "text": "Zamiana (2,3), ponieważ daje najniższy koszt równy 25", "correct": true },
-      { "text": "Zamiana (1,2), ponieważ algorytm zawsze zaczyna od lewej strony macierzy", "correct": false },
-      { "text": "Zamiana (4,5), bo rzuca najwyższy koszt ucieczki", "correct": false },
-      { "text": "Żaden, algorytm wpada w minimum lokalne", "correct": false }
-    ]
-  },
-  {
-    "question": "Po wykonaniu ruchu zamiany (2,3) w Tabu Search, co dokładnie ląduje na Liście Tabu o długości 2?",
-    "image": "",
-    "answers": [
-      { "text": "Ruch odwrotny, czyli zakaz ponownej zamiany (2,3), aby zablokować algorytmowi możliwość natychmiastowego powrotu do stanu poprzedniego", "correct": true },
-      { "text": "Zapisywana jest cała nowa permutacja (1,3,2,4,5) by sprawdzić ją z Prawem Amdahla", "correct": false },
-      { "text": "Ruch (3,4), ponieważ to kolejny sąsiad na liście", "correct": false },
-      { "text": "Koszt 25, zablokowany do końca działania programu", "correct": false }
-    ]
-  },
-  {
-    "question": "Czym jest Kryterium Aspiracji w metaheurystyce z Listą Tabu?",
-    "image": "",
-    "answers": [
-      { "text": "To 'VIP pass', który pozwala zignorować blokadę z Listy Tabu, jeśli dany zablokowany ruch prowadzi do rozwiązania obiektywnie lepszego niż najlepsze globalne znalezione do tej pory", "correct": true },
-      { "text": "Jest to moment, w którym algorytm rezygnuje z dalszych poszukiwań, uznając wynik za aspirujący do optimum", "correct": false },
-      { "text": "Kryterium wymuszające użycie zawsze gorszego rozwiązania, żeby uciec z dołka", "correct": false },
-      { "text": "Reguła skracająca listę Tabu z 2 do 1", "correct": false }
-    ]
-  },
-  {
-    "question": "W Symulowanym Wyżarzaniu obecny koszt to 100. Rozważamy kandydata o koszcie 92 przy T=10. Jaka będzie decyzja algorytmu Metropolisa?",
-    "image": "",
-    "answers": [
-      { "text": "Rozwiązanie zostaje zaakceptowane w ciemno, ponieważ nowy koszt (92) jest mniejszy od obecnego (100)", "correct": true },
-      { "text": "Odrzuca, ponieważ brakuje prawdopodobieństwa z rzutu kostką", "correct": false },
-      { "text": "Liczy prawdopodobieństwo ze wzoru e^(-8/10) i losuje", "correct": false },
-      { "text": "Zwiększa temperaturę T do 100 by wyżarzyć rdzeń", "correct": false }
-    ]
-  },
-  {
-    "question": "CurCost=92, NewCost=105, T=10. Oblicz prawdopodobieństwo akceptacji gorszego rozwiązania i oceń czy zostanie zaakceptowane dla wylosowanego r=0,3.",
-    "image": "",
-    "answers": [
-      { "text": "Delta = 13. p = e^(-1.3) ≈ 0,2725. Ponieważ r=0,3 nie jest mniejsze od 0,2725 (0,3 < 0,2725 to FAŁSZ), rozwiązanie zostaje ODRZUCONE", "correct": true },
-      { "text": "Delta = -13. p = e^(1.3) ≈ 3,6. Akceptujemy zawsze", "correct": false },
-      { "text": "Delta = 13. p = e^(-1.3) ≈ 0,2725. Akceptujemy, bo r=0,3 jest blisko p", "correct": false },
-      { "text": "Odrzucamy z automatu, wyżarzanie nigdy nie bierze wartości powyżej 100", "correct": false }
-    ]
-  },
-  {
-    "question": "Jak obniżenie Temperatury (T) w końcowej fazie Symulowanego Wyżarzania wpływa na algorytm?",
-    "image": "",
-    "answers": [
-      { "text": "Szansa na akceptację gorszych rozwiązań drastycznie maleje, a algorytm staje się 'zachłanny', skupiając się na eksploatacji lokalnego minimum", "correct": true },
-      { "text": "Zwiększa się szansa na potężne skoki po przestrzeni rozwiązań (dzika eksploracja)", "correct": false },
-      { "text": "Lista Tabu zostaje wyczyszczona by zwolnić RAM", "correct": false },
-      { "text": "Złożoność obliczeniowa rośnie do O(n!) zżerając CPU", "correct": false }
-    ]
-  },
-  {
-    "question": "W algorytmie ewolucyjnym krzyżujemy jednopunktowo po 3. pozycji P1=(1,2,1 | 3,2,1) i P2=(2,1,3 | 1,2,3). Jak będzie wyglądał Potomek 1 (O1) biorący lewą stronę z P1?",
-    "image": "",
-    "answers": [
-      { "text": "O1 = (1, 2, 1, 1, 2, 3)", "correct": true },
-      { "text": "O1 = (2, 1, 3, 3, 2, 1)", "correct": false },
-      { "text": "O1 = (1, 2, 1, 3, 2, 1)", "correct": false },
-      { "text": "O1 = (3, 2, 1, 1, 2, 3)", "correct": false }
-    ]
-  },
-  {
-    "question": "Jaka jest główna rola selekcji (np. koła ruletki) w algorytmach genetycznych rozwiązujących problem pokolorowania grafu?",
-    "image": "",
-    "answers": [
-      { "text": "Preferowanie 'sigm' - osobników o wyższym fitness (mniejszej liczbie konfliktów), dając im matematycznie większą szansę na reprodukcję i transfer dobrych genów", "correct": true },
-      { "text": "Losowe zabijanie połowy populacji dla oszczędności pamięci (Prawa Amdahla)", "correct": false },
-      { "text": "Wymuszanie mutacji u każdego osobnika na krawędzi grafu", "correct": false },
-      { "text": "Tworzenie macierzy incydencji w czasie O(1)", "correct": false }
-    ]
-  },
-  {
-    "question": "Problem kolorowania grafu. Dlaczego obecność pełnego trójkąta (kliki 3-elementowej) w grafie wymusza użycie absolutnego minimum 3 kolorów?",
-    "image": "",
-    "answers": [
-      { "text": "Ponieważ każdy wierzchołek trójkąta jest bezpośrednio połączony z dwoma pozostałymi. Nie da się użyć 2 kolorów bez wywołania konfliktu na co najmniej jednej krawędzi.", "correct": true },
-      { "text": "Ze względu na wzór Eulera dla wielościanów", "correct": false },
-      { "text": "Bo algorytm zachłanny zawsze koloruje grafy cyframi nieparzystymi", "correct": false },
-      { "text": "Ponieważ skręt w lewo (CCW) w trójkącie wymusza dodatni wyznacznik det>0", "correct": false }
-    ]
-  },
-  {
-    "question": "Program działał na 1 procesorze T1=80s. Po odpaleniu na 8 procesorach czas spadł do T8=14s. Oblicz przyspieszenie S8 oraz efektywność E8.",
-    "image": "",
-    "answers": [
-      { "text": "S8 = 80/14 ≈ 5,71. Efektywność E8 = 5,71/8 ≈ 0,714 (71,4%)", "correct": true },
-      { "text": "S8 = 8. Efektywność E8 = 100%", "correct": false },
-      { "text": "S8 = 14/80 ≈ 0,175. Efektywność E8 = 17,5%", "correct": false },
-      { "text": "S8 = 66s. Efektywność to ułamek logarytmiczny", "correct": false }
-    ]
-  },
-  {
-    "question": "Co mówi inżynierom brutalne Prawo Amdahla w kontekście optymalizacji kodu?",
-    "image": "",
-    "answers": [
-      { "text": "Maksymalne przyspieszenie oprogramowania jest trwale ograniczone przez tę część kodu, która musi być wykonana sekwencyjnie (S_max = 1 / f_seq). Zawsze istnieje sufit możliwości.", "correct": true },
-      { "text": "Każde podwojenie liczby rdzeni daje gwarantowany, liniowy spadek czasu wykonywania", "correct": false },
-      { "text": "Złożoność pamięciowa macierzy sąsiedztwa rośnie wykładniczo z ułamkiem 1/T", "correct": false },
-      { "text": "Wątki nigdy nie blokują się wzajemnie na mutexach, jeśli używamy C++", "correct": false }
-    ]
-  },
-  {
-    "question": "W geometrii obliczeniowej wzór orient(P,Q,R) = (xQ−xP)(yR−yP) − (yQ−yP)(xR−xP) wyrzucił wynik równy 13 dla punktów A(1,1), B(5,4), C(2,5). Co to oznacza?",
-    "image": "",
-    "answers": [
-      { "text": "Wynik jest dodatni (>0), co oznacza skręt w lewo (Counter-Clockwise - CCW) idąc od A przez B do C.", "correct": true },
-      { "text": "Punkty leżą idealnie w jednej linii prostej (współliniowe)", "correct": false },
-      { "text": "Skręt ostro w prawo (Clockwise - CW) z ujemnym wektorem", "correct": false },
-      { "text": "Błąd zaokrąglenia funkcji trygonometrycznej sinus", "correct": false }
-    ]
-  },
-  {
-    "question": "Kiedy z algorytmu skrętu wyjdzie nam orientacja RÓWNA ZERO (det = 0)?",
-    "image": "",
-    "answers": [
-      { "text": "Gdy badana trójka punktów jest idealnie współliniowa (leżą na tej samej prostej, wektor nie ma skrętu)", "correct": true },
-      { "text": "Gdy przecięcie odcinków tworzy kąt prosty 90 stopni", "correct": false },
-      { "text": "Gdy algorytm Tabu Search wyrzuci wierzchołek poza obszar macierzy", "correct": false },
-      { "text": "Zawsze, gdy punkty tworzą trójkąt równoboczny", "correct": false }
-    ]
-  },
-  {
-    "question": "Jak, korzystając wyłącznie z wyznaczników orientacji, udowodnisz że odcinek AB i odcinek CD przecinają się na płaszczyźnie?",
-    "image": "",
-    "answers": [
-      { "text": "Sprawdzam, czy punkty C i D mają przeciwne znaki orientacji względem wektora AB (stoją okrakiem) ORAZ czy punkty A i B mają przeciwne znaki względem wektora CD.", "correct": true },
-      { "text": "Sumuję wszystkie wyznaczniki, i jeśli wynik jest większy od zera, odcinki się tną", "correct": false },
-      { "text": "Sprawdzam odległość Euklidesową - jeśli jest krótsza niż długość C-D, to krawędzie zachodzą", "correct": false },
-      { "text": "Korzystam z Prawa Amdahla by zrównoleglić wektory w O(1)", "correct": false }
-    ]
-  },
-  {
-    "question": "Do czego m.in. praktycznie wykorzystuje się Problem Kolorowania Grafów w pracy inżyniera telekomunikacji?",
-    "image": "",
-    "answers": [
-      { "text": "Do przydziału częstotliwości w stacjach bazowych GSM/LTE, tak aby pobliskie (nakładające się zasięgiem) nadajniki używały innych fal (innych kolorów) i nie zakłócały się nawzajem.", "correct": true },
-      { "text": "Do kompresowania obrazków w formacie JPEG z użyciem drzewa Huffmana", "correct": false },
-      { "text": "Do wyznaczania najkrótszej ścieżki przejazdu kuriera (Komiwojażer TSP)", "correct": false },
-      { "text": "Do sortowania tablic wielowymiarowych przez kopcowanie w O(n log n)", "correct": false }
+      {
+        "text": "Wzrost temperatury, wzrost pCO2 i spadek pH (wzrost stężenia H+)",
+        "correct": true
+      },
+      {
+        "text": "Spadek temperatury i spadek pCO2",
+        "correct": false
+      },
+      {
+        "text": "Wzrost prężności tlenu",
+        "correct": false
+      },
+      {
+        "text": "Wzrost pH (spadek stężenia H+)",
+        "correct": false
+      }
     ]
   }
 ]
