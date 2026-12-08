@@ -86,3 +86,126 @@ button:disabled {
     background-color: #444;
     cursor: not-allowed;
 }
+
+/* ---------- licznik odpowiedzi ---------- */
+
+.quiz-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.6rem;
+}
+
+.quiz-top .counter {
+    margin-bottom: 0;
+}
+
+.stats {
+    display: flex;
+    justify-content: center;
+    gap: 0.6rem;
+    margin-bottom: 1rem;
+}
+
+.stats-left-aligned {
+    justify-content: flex-start;
+    margin-bottom: 0;
+    margin-top: 0.4rem;
+}
+
+.stat {
+    min-width: 2.2rem;
+    padding: 0.2rem 0.6rem;
+    border-radius: 6px;
+    background-color: #2c2c2c;
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+    text-align: center;
+}
+
+.stat-correct { color: #66bb6a; }
+.stat-wrong   { color: #ef5350; }
+.stat-left    { color: #aaaaaa; }
+
+.imported-note {
+    font-size: 0.9rem;
+    color: #aaaaaa;
+    margin-top: 0;
+}
+
+/* ---------- przyciski ---------- */
+
+.nav-row {
+    display: flex;
+    gap: 0.8rem;
+    margin-top: 0.8rem;
+}
+
+.secondary-btn {
+    background-color: #2c2c2c;
+}
+
+.secondary-btn:hover:not(:disabled) {
+    background-color: #383838;
+}
+
+.small-btn {
+    width: auto;
+    padding: 6px 14px;
+    font-size: 0.9rem;
+}
+
+.danger-btn {
+    background-color: #c62828;
+}
+
+.danger-btn:hover:not(:disabled) {
+    background-color: #e53935;
+}
+
+/* ---------- menu podejść ---------- */
+
+.attempts-header {
+    margin-top: 2rem;
+    margin-bottom: 0.8rem;
+    color: #aaaaaa;
+    font-weight: 500;
+    text-align: left;
+}
+
+.attempts-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+    text-align: left;
+}
+
+.attempt-item {
+    background-color: #2c2c2c;
+    padding: 1rem;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+}
+
+.attempt-name {
+    font-weight: 600;
+}
+
+.attempt-meta {
+    font-size: 0.85rem;
+    color: #aaaaaa;
+    margin-top: 0.2rem;
+}
+
+.attempt-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.attempt-item .stat {
+    background-color: #1e1e1e;
+}

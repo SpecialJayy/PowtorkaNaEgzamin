@@ -23,22 +23,35 @@
 <div class="container">
     <div id="start-screen" class="screen">
         <h1>Aplikacja do Quizów</h1>
-        <button id="start-btn" onclick="startQuiz()" disabled>Ładowanie pytań...</button>
+        <button id="start-btn" onclick="newAttempt()" disabled>Ładowanie pytań...</button>
+        <h3 id="attempts-header" class="attempts-header" style="display: none;">Podejścia</h3>
+        <div id="attempts-list" class="attempts-list"></div>
     </div>
 
     <div id="quiz-screen" class="screen" style="display: none;">
-        <div id="counter" class="counter"></div>
+        <div class="quiz-top">
+            <button class="small-btn" onclick="showMenu()">Menu</button>
+            <div id="counter" class="counter"></div>
+        </div>
+        <div id="stats" class="stats"></div>
         <h2 id="question-text"></h2>
         <img id="question-image" src="" alt="Zdjęcie do pytania" style="display: none;">
+        <p id="imported-note" class="imported-note" style="display: none;">
+            Odpowiedziano w poprzedniej wersji aplikacji – wynik tego pytania nie został zapisany.
+        </p>
         <div id="answers" class="answers-grid"></div>
         <button id="check-btn" onclick="checkAnswer()">Sprawdź</button>
-        <button id="next-btn" onclick="nextQuestion()" style="display: none;">Następne pytanie</button>
+        <div class="nav-row">
+            <button id="prev-btn" class="secondary-btn" onclick="prevQuestion()">Poprzednie pytanie</button>
+            <button id="next-btn" class="secondary-btn" onclick="nextQuestion()">Następne pytanie</button>
+        </div>
     </div>
 
     <div id="result-screen" class="screen" style="display: none;">
         <h2>Koniec quizu!</h2>
+        <div id="result-stats" class="stats"></div>
         <p id="score"></p>
-        <button onclick="startQuiz()">Rozpocznij nowe podejście</button>
+        <button onclick="showMenu()">Wróć do menu</button>
     </div>
 </div>
 <script src="script.js"></script>
