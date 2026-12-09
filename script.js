@@ -1,10 +1,13 @@
 const STORAGE_KEY = 'quizAttempts_v1';
+const BACKUP_KEY = 'quizAttempts_v1_backup';
+const STORE_VERSION = 2;     // 1 = bez pola version (przed tematami), 2 = excludedTopics
 
 let allQuestions = [];
 let questionByText = new Map();
 let store = { attempts: [], seeded: false };
 let attempt = null;          // aktualnie otwarte podejście
 let activeQuestions = [];    // pytania w kolejności z podejścia
+let topicList = [];          // tematy w kolejności pierwszego wystąpienia w jsonie
 
 // Ostateczny czyściciel z
 function cleanText(text) {
@@ -21,16 +24,176 @@ function shuffle(array) {
     return array;
 }
 
+// ---------- tematy ----------
+
+// temat z pola topic/TOPIC, a jak go nie ma – z prefiksu "[Zad. 7 – BST] ..."
+function getTopic(q) {
+    const t = q.topic ?? q.TOPIC;
+    if (typeof t === 'string' && t.trim()) return t.trim();
+    const m = q.question.match(/^\[([^\]]*)\]/);
+    if (m) {
+        const name = m[1]
+            .replace(/^Zad\.\s*\d+\s*[–-]\s*/, '')
+            .replace(/^Zad\.\s*dodatkowe\s*[–-]\s*/, '')
+            .trim();
+        if (name) return name;
+    }
+    return 'Inne';
+}
+
+function excludedSet() {
+    return new Set(attempt.excludedTopics || []);
+}
+
+function isAnswered(i) {
+    const st = attempt.answers[i] && attempt.answers[i].status;
+    return st === 'correct' || st === 'wrong' || st === 'imported';
+}
+
+// następne nieodpowiedziane pytanie z zaznaczonych tematów; najpierw dalej w kolejce, potem od początku
+function findNext(from) {
+    const ex = excludedSet();
+    const ok = i => activeQuestions[i] && !ex.has(activeQuestions[i].topicName) && !isAnswered(i);
+    for (let i = from + 1; i < activeQuestions.length; i++) if (ok(i)) return i;
+    for (let i = 0; i < from; i++) if (ok(i)) return i;
+    return -1;
+}
+
+// poprzednie pytanie: z zaznaczonego tematu albo już odpowiedziane
+function findPrev(from) {
+    const ex = excludedSet();
+    for (let i = from - 1; i >= 0; i--) {
+        const q = activeQuestions[i];
+        if (q && (isAnswered(i) || !ex.has(q.topicName))) return i;
+    }
+    return -1;
+}
+
+function renderTopics() {
+    const list = document.getElementById('topics-list');
+    list.innerHTML = '';
+    const ex = excludedSet();
+    const counts = new Map(topicList.map(t => [t, { done: 0, total: 0 }]));
+    activeQuestions.forEach((q, i) => {
+        if (!q) return;
+        const c = counts.get(q.topicName);
+        c.total++;
+        if (isAnswered(i)) c.done++;
+    });
+
+    topicList.forEach(t => {
+        const c = counts.get(t);
+        if (!c.total) return;
+        const label = document.createElement('label');
+        label.className = 'topic-option';
+        const input = document.createElement('input');
+        input.type = 'checkbox';
+        input.checked = !ex.has(t);
+        input.onchange = () => toggleTopic(t, input.checked);
+        const name = document.createElement('span');
+        name.className = 'topic-name';
+        name.innerText = t;
+        const count = document.createElement('span');
+        count.className = 'topic-count';
+        count.innerText = `${c.done}/${c.total}`;
+        label.append(input, name, count);
+        list.appendChild(label);
+    });
+
+    const hint = document.getElementById('topics-hint');
+    if (topicList.every(t => ex.has(t) || !counts.get(t).total)) hint.innerText = 'Zaznacz przynajmniej jeden temat.';
+    else if (findNext(attempt.current) === -1) hint.innerText = 'Wszystkie pytania z zaznaczonych tematów są już odpowiedziane.';
+    else hint.innerText = '';
+}
+
+function toggleTopic(t, on) {
+    const ex = excludedSet();
+    if (on) ex.delete(t); else ex.add(t);
+    attempt.excludedTopics = [...ex];
+    saveStore();
+    renderTopics();
+    updateNav();
+}
+
+function setAllTopics(on) {
+    attempt.excludedTopics = on ? [] : [...topicList];
+    saveStore();
+    renderTopics();
+    updateNav();
+}
+
 // ---------- localStorage ----------
 
 function loadStore() {
+    let raw = null;
     try {
-        const raw = localStorage.getItem(STORAGE_KEY);
+        raw = localStorage.getItem(STORAGE_KEY);
         if (raw) store = JSON.parse(raw);
     } catch (e) {
         console.error("nie udało się odczytać zapisanych podejść:", e);
+        backupRaw(raw);   // uszkodzone dane – zachowaj surową kopię zanim cokolwiek je nadpisze
+        store = { attempts: [], seeded: false };
     }
+    if (!store || typeof store !== 'object' || Array.isArray(store)) store = { attempts: [], seeded: false };
+
+    const oldVersion = Number.isInteger(store.version) ? store.version : 1;
+    if (raw && oldVersion < STORE_VERSION) backupRaw(raw);
+    const changed = migrateStore();
+    if (changed && raw) saveStore();   // nadpisz zapis nowym formatem (postęp bez zmian)
+}
+
+// kopia zapasowa robiona tylko raz – późniejsze migracje jej nie nadpisują
+function backupRaw(raw) {
+    if (!raw) return;
+    try {
+        if (!localStorage.getItem(BACKUP_KEY)) localStorage.setItem(BACKUP_KEY, raw);
+    } catch (e) {
+        console.error("nie udało się zrobić kopii zapasowej:", e);
+    }
+}
+
+// doprowadza zapis (również ze starszych wersji) do aktualnego formatu; zwraca true gdy coś zmieniono
+// postęp (order, current, answers, imported) nie jest usuwany – co najwyżej uzupełniany
+function migrateStore() {
+    const before = JSON.stringify(store);
+    const now = Date.now();
+
     if (!Array.isArray(store.attempts)) store.attempts = [];
+    store.seeded = store.seeded === true;
+
+    // podejście bez listy pytań nie da się otworzyć – tylko takie są pomijane (są w kopii zapasowej)
+    store.attempts = store.attempts.filter(a => a && typeof a === 'object' && Array.isArray(a.order));
+
+    const ids = new Set();
+    store.attempts.forEach(a => {
+        a.order = a.order.filter(t => typeof t === 'string');
+        // pytania dodane do jsona po utworzeniu podejścia trafiają na koniec – indeksy odpowiedzi zostają stałe
+        const inOrder = new Set(a.order);
+        const added = allQuestions.map(q => q.question).filter(t => !inOrder.has(t));
+        if (added.length) a.order.push(...shuffle(added));
+
+        if (typeof a.id !== 'string' || !a.id || ids.has(a.id)) a.id = makeId();
+        ids.add(a.id);
+        if (typeof a.name !== 'string' || !a.name.trim()) a.name = 'Podejście';
+        if (typeof a.createdAt !== 'number') a.createdAt = typeof a.updatedAt === 'number' ? a.updatedAt : now;
+        if (typeof a.updatedAt !== 'number') a.updatedAt = a.createdAt;
+        if (!Number.isInteger(a.current) || a.current < 0) a.current = 0;
+
+        if (Array.isArray(a.answers)) a.answers = Object.assign({}, a.answers);
+        if (!a.answers || typeof a.answers !== 'object') a.answers = {};
+
+        if (a.imported !== undefined &&
+            !(a.imported && typeof a.imported.correct === 'number' && typeof a.imported.wrong === 'number')) {
+            delete a.imported;
+        }
+
+        // nowe w wersji 2: tematy wyłączone z losowania (domyślnie wszystkie włączone)
+        if (!Array.isArray(a.excludedTopics)) a.excludedTopics = [];
+        a.excludedTopics = [...new Set(a.excludedTopics.filter(t => typeof t === 'string'))];
+    });
+
+    store.version = STORE_VERSION;
+    return JSON.stringify(store) !== before;
 }
 
 function saveStore() {
@@ -62,6 +225,7 @@ async function seedDefaultAttempt() {
             order: seed.order,
             current: seed.current,
             answers: answers,
+            excludedTopics: [],
             imported: { correct: seed.importedCorrect, wrong: seed.answeredCount - seed.importedCorrect }
         });
         store.seeded = true;
@@ -79,7 +243,11 @@ async function loadQuestions() {
         // Dodany dummy parametr żeby ominąć cache przy fetchowaniu podczas devu
         const response = await fetch('questionsAndAnswers.json?v=' + new Date().getTime());
         allQuestions = await response.json();
-        allQuestions.forEach(q => questionByText.set(q.question, q));
+        allQuestions.forEach(q => {
+            q.topicName = getTopic(q);
+            questionByText.set(q.question, q);
+            if (!topicList.includes(q.topicName)) topicList.push(q.topicName);
+        });
         loadStore();
         await seedDefaultAttempt();
         document.getElementById('start-btn').disabled = false;
@@ -121,6 +289,7 @@ function showScreen(id) {
     ['start-screen', 'quiz-screen', 'result-screen'].forEach(s => {
         document.getElementById(s).style.display = s === id ? 'block' : 'none';
     });
+    document.getElementById('topics-panel').style.display = id === 'quiz-screen' ? 'block' : 'none';
 }
 
 function showMenu() {
@@ -184,7 +353,8 @@ function newAttempt() {
         updatedAt: Date.now(),
         order: shuffle(allQuestions.map(q => q.question)),
         current: 0,
-        answers: {}
+        answers: {},
+        excludedTopics: []
     };
     store.attempts.push(a);
     saveStore();
@@ -207,16 +377,22 @@ function openAttempt(id) {
     activeQuestions = attempt.order.map(t => questionByText.get(t) || null);
     if (attempt.current >= activeQuestions.length) attempt.current = activeQuestions.length - 1;
     if (attempt.current < 0) attempt.current = 0;
-    skipMissing(1);
+    if (!Array.isArray(attempt.excludedTopics)) attempt.excludedTopics = [];
+    if (!activeQuestions[attempt.current]) {
+        // bieżące pytanie usunięte z jsona – idź do najbliższego istniejącego
+        let i = findNext(attempt.current);
+        if (i === -1) i = activeQuestions.findIndex(q => q);
+        if (i === -1) return;
+        attempt.current = i;
+    }
     showScreen('quiz-screen');
     showQuestion();
 }
 
-// przesuwa current na najbliższe istniejące pytanie w danym kierunku
-function skipMissing(dir) {
-    while (attempt.current >= 0 && attempt.current < activeQuestions.length && !activeQuestions[attempt.current]) {
-        attempt.current += dir;
-    }
+function backToQuiz() {
+    if (!attempt) return showMenu();
+    showScreen('quiz-screen');
+    showQuestion();
 }
 
 // ---------- quiz ----------
@@ -241,6 +417,7 @@ function showQuestion() {
     updateStats();
 
     // Czyszczenie treści pytania z cite
+    document.getElementById('question-topic').innerText = q.topicName;
     document.getElementById('question-text').innerText = cleanText(q.question);
 
     const imgEl = document.getElementById('question-image');
@@ -298,8 +475,8 @@ function showQuestion() {
 
     document.getElementById('imported-note').style.display = state.status === 'imported' ? 'block' : 'none';
     document.getElementById('check-btn').style.display = answered ? 'none' : 'block';
-    document.getElementById('prev-btn').disabled = !hasQuestion(idx, -1);
-    document.getElementById('next-btn').innerText = hasQuestion(idx, 1) ? 'Następne pytanie' : 'Zakończ';
+    updateNav();
+    renderTopics();
 
     // Ręczne odpalenie MathJaxa na kontenerze quizu
     if (window.MathJax && window.MathJax.typesetPromise) {
@@ -309,11 +486,9 @@ function showQuestion() {
     }
 }
 
-function hasQuestion(from, dir) {
-    for (let i = from + dir; i >= 0 && i < activeQuestions.length; i += dir) {
-        if (activeQuestions[i]) return true;
-    }
-    return false;
+function updateNav() {
+    document.getElementById('prev-btn').disabled = findPrev(attempt.current) === -1;
+    document.getElementById('next-btn').innerText = findNext(attempt.current) !== -1 ? 'Następne pytanie' : 'Zakończ';
 }
 
 function checkAnswer() {
@@ -347,24 +522,26 @@ function checkAnswer() {
     saveStore();
 
     updateStats();
+    updateNav();
+    renderTopics();
     document.getElementById('check-btn').style.display = 'none';
 }
 
 function nextQuestion() {
-    if (!hasQuestion(attempt.current, 1)) {
+    const i = findNext(attempt.current);
+    if (i === -1) {
         showResults();
         return;
     }
-    attempt.current++;
-    skipMissing(1);
+    attempt.current = i;
     saveStore();
     showQuestion();
 }
 
 function prevQuestion() {
-    if (!hasQuestion(attempt.current, -1)) return;
-    attempt.current--;
-    skipMissing(-1);
+    const i = findPrev(attempt.current);
+    if (i === -1) return;
+    attempt.current = i;
     saveStore();
     showQuestion();
 }
@@ -376,6 +553,7 @@ function showResults() {
     let text = `Zaliczyłeś ${s.correct} z ${s.total} pytań bezbłędnie.`;
     if (s.unanswered > 0) text += ` Bez odpowiedzi: ${s.unanswered} – możesz wrócić do tego podejścia z menu.`;
     document.getElementById('score').innerText = text;
+    document.getElementById('back-to-quiz-btn').style.display = s.unanswered > 0 ? 'block' : 'none';
 }
 
 loadQuestions();

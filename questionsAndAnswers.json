@@ -1,5 +1,6 @@
 [
   {
+    "topic": "wyszukiwanie",
     "question": "[Zad. 1 – wyszukiwanie] (kolokwium z lat ubiegłych) Algorytm wyszukiwania interpolacyjnego działa najefektywniej, gdy dane są: A. posortowane rosnąco, B. równomiernie rozłożone, C. losowe.",
     "image": "",
     "answers": [
@@ -18,6 +19,7 @@
     ]
   },
   {
+    "topic": "wyszukiwanie",
     "question": "[Zad. 1 – wyszukiwanie] (kolokwium z lat ubiegłych) Najefektywniejszym algorytmem wyszukiwania w dwukierunkowej, uporządkowanej liście wiązanej jest: A. liniowe, B. binarne, C. interpolacyjne.",
     "image": "",
     "answers": [
@@ -36,6 +38,7 @@
     ]
   },
   {
+    "topic": "listy",
     "question": "[Zad. 2 – listy] (kolokwium z lat ubiegłych) Operacją dwukierunkowej listy wiązanej ze wskaźnikiem do pierwszego i ostatniego elementu, której złożoność czasowa zależy od długości tej listy, jest:",
     "image": "",
     "answers": [
@@ -66,6 +69,7 @@
     ]
   },
   {
+    "topic": "listy",
     "question": "[Zad. 2 – listy] (kolokwium z lat ubiegłych) Operacją jednokierunkowej listy wiązanej ze wskaźnikiem do pierwszego i ostatniego elementu, której złożoność czasowa zależy od długości tej listy, jest:",
     "image": "",
     "answers": [
@@ -96,6 +100,7 @@
     ]
   },
   {
+    "topic": "stos",
     "question": "[Zad. 3 – stos] (kolokwium z lat ubiegłych) Zakładając, że dany jest stos o pojemności 5, proszę podać jego stan po wykonaniu sekwencji operacji: push(7), push(4), pop(), push(3), push(2), pop(), push(5), pop(), pop(), push(4), push(3), pop(), push(2), push(5). Wynik zaczynając od wartości na wierzchołku stosu.",
     "image": "",
     "answers": [
@@ -118,6 +123,7 @@
     ]
   },
   {
+    "topic": "kolejka FIFO",
     "question": "[Zad. 3 – kolejka FIFO] (kolokwium z lat ubiegłych) Zakładając, że dana jest kolejka FIFO o pojemności 5, proszę podać jej stan po wykonaniu sekwencji operacji: enqueue(7), enqueue(4), dequeue(), enqueue(3), enqueue(2), dequeue(), enqueue(5), dequeue(), dequeue(), enqueue(4), enqueue(3), dequeue(), enqueue(2), enqueue(5). Wynik zaczynając od wartości na początku kolejki.",
     "image": "",
     "answers": [
@@ -140,6 +146,7 @@
     ]
   },
   {
+    "topic": "złożoność operacji",
     "question": "[Zad. 4 – złożoność operacji] (kolokwium z lat ubiegłych) Złożoność czasowa standardowo realizowanych operacji enqueue i dequeue dla kolejki FIFO o rozmiarze n, reprezentowanej w oparciu o jednokierunkową listę wiązaną, wynosi:",
     "image": "",
     "answers": [
@@ -162,6 +169,7 @@
     ]
   },
   {
+    "topic": "złożoność operacji",
     "question": "[Zad. 4 – złożoność operacji] (kolokwium z lat ubiegłych) Złożoność czasowa standardowo realizowanych operacji push i pop dla stosu o rozmiarze n, reprezentowanego w oparciu o jednokierunkową listę wiązaną, wynosi:",
     "image": "",
     "answers": [
@@ -184,6 +192,7 @@
     ]
   },
   {
+    "topic": "sortowanie",
     "question": "[Zad. 5 – sortowanie] (kolokwium z lat ubiegłych) Do każdego z poniższych algorytmów (wersja standardowa) proszę podać złożoność czasową w najgorszym przypadku: sortowanie przez scalanie, sortowanie szybkie, sortowanie przez wstawianie, sortowanie przez zliczanie.",
     "image": "",
     "answers": [
@@ -206,6 +215,7 @@
     ]
   },
   {
+    "topic": "sortowanie",
     "question": "[Zad. 5 – sortowanie] (kolokwium z lat ubiegłych) Do każdego z poniższych algorytmów (wersja standardowa) proszę podać złożoność czasową w najlepszym przypadku: sortowanie przez scalanie, sortowanie szybkie, sortowanie przez wstawianie, sortowanie przez zliczanie.",
     "image": "",
     "answers": [
@@ -228,6 +238,7 @@
     ]
   },
   {
+    "topic": "haszowanie",
     "question": "[Zad. 6 – haszowanie] (kolokwium z lat ubiegłych) Proszę wstawić kolejno klucze k: 13, 7, 10, 8, 17, 4 do tablicy haszującej o rozmiarze m = 7, korzystając z funkcji haszującej dzielenia modularnego oraz z metody rozwiązywania kolizji przez próbkowanie liniowe. Podaj funkcję haszującą i końcową zawartość tablicy (indeksy 0…6, X – puste miejsce).",
     "image": "",
     "answers": [
@@ -250,6 +261,7 @@
     ]
   },
   {
+    "topic": "haszowanie",
     "question": "[Zad. 6 – haszowanie] (kolokwium z lat ubiegłych) Proszę wstawić kolejno klucze k: 14, 8, 5, 15, 6, 9 do tablicy haszującej o rozmiarze m = 7, korzystając z funkcji haszującej dzielenia modularnego oraz z metody rozwiązywania kolizji przez próbkowanie liniowe. Podaj funkcję haszującą i końcową zawartość tablicy (indeksy 0…6, X – puste miejsce).",
     "image": "",
     "answers": [
@@ -272,6 +284,7 @@
     ]
   },
   {
+    "topic": "BST",
     "question": "[Zad. 7 – BST] (kolokwium z lat ubiegłych) Drzewo BST utworzono przez wstawienie do niego, kolejno, węzłów o wartościach: 25, 29, 10, 28, 18, 6, 14, 32, 30, 8. Jak wygląda to drzewo (zapis PREORDER)?",
     "image": "",
     "answers": [
@@ -294,6 +307,7 @@
     ]
   },
   {
+    "topic": "BST",
     "question": "[Zad. 7 – BST] (kolokwium z lat ubiegłych) Drzewo BST utworzono przez wstawienie, kolejno: 25, 29, 10, 28, 18, 6, 14, 32, 30, 8. Ile liści jest w drzewie, który węzeł jest poprzednikiem węzła 25 i czy drzewo wynikowe jest zrównoważone?",
     "image": "",
     "answers": [
@@ -316,6 +330,7 @@
     ]
   },
   {
+    "topic": "kopiec",
     "question": "[Zad. 8 – kopiec] (kolokwium z lat ubiegłych) Dla stwierdzeń dotyczących kopca typu MAKSIMUM zaznacz PRAWDZIWE:",
     "image": "",
     "answers": [
@@ -334,6 +349,7 @@
     ]
   },
   {
+    "topic": "kopiec",
     "question": "[Zad. 8 – kopiec] (kolokwium z lat ubiegłych) Dla stwierdzeń dotyczących kopca typu MINIMUM zaznacz PRAWDZIWE:",
     "image": "",
     "answers": [
@@ -352,6 +368,7 @@
     ]
   },
   {
+    "topic": "BFS",
     "question": "[Zad. 9 – BFS] (kolokwium z lat ubiegłych) Proszę wypisać węzły grafu skierowanego G, reprezentowanego listą sąsiedztwa: A -> B E; B -> C; C -> B D F; D -> C; E -> F A; F -> A B, w kolejności, w jakiej zostaną odwiedzone w trakcie wykonania algorytmu BFS. Dla każdego węzła podaj węzeł, z którego został odwiedzony. Start: węzeł A.",
     "image": "",
     "answers": [
@@ -374,6 +391,7 @@
     ]
   },
   {
+    "topic": "BFS",
     "question": "[Zad. 9 – BFS] (kolokwium z lat ubiegłych) Proszę wypisać węzły grafu skierowanego G, reprezentowanego listą sąsiedztwa: A -> B E; B -> C; C -> B D F; D -> C; E -> F A; F -> A B, w kolejności, w jakiej zostaną odwiedzone w trakcie wykonania algorytmu BFS. Dla każdego węzła podaj węzeł, z którego został odwiedzony. Start: węzeł C.",
     "image": "",
     "answers": [
@@ -392,6 +410,7 @@
     ]
   },
   {
+    "topic": "wyszukiwanie",
     "question": "[Zad. 1 – wyszukiwanie] Złożoność pesymistyczna wyszukiwania liniowego, binarnego i interpolacyjnego (w tablicy) wynosi odpowiednio:",
     "image": "",
     "answers": [
@@ -414,6 +433,7 @@
     ]
   },
   {
+    "topic": "listy",
     "question": "[Zad. 2 – listy] Które operacje mają złożoność O(1) w liście TABLICOWEJ, a O(n) w liście jednokierunkowej (bez dodatkowych pól)?",
     "image": "",
     "answers": [
@@ -440,6 +460,7 @@
     ]
   },
   {
+    "topic": "stos",
     "question": "[Zad. 3 – stos] Zakładając, że dany jest stos o pojemności 5, proszę podać jego stan po wykonaniu sekwencji operacji: push(3), pop(), push(8), push(6), pop(), push(1), pop(), pop(), push(2), push(2), push(1), push(6), push(1), pop(), pop(). Wynik zaczynając od wartości na wierzchołku stosu.",
     "image": "",
     "answers": [
@@ -462,6 +483,7 @@
     ]
   },
   {
+    "topic": "złożoność operacji",
     "question": "[Zad. 4 – złożoność operacji] Złożoność czasowa standardowo realizowanych operacji enqueue i dequeue dla kolejki FIFO reprezentowanej w oparciu o cykliczną dwukierunkową listę z wartownikiem o rozmiarze n wynosi:",
     "image": "",
     "answers": [
@@ -484,6 +506,7 @@
     ]
   },
   {
+    "topic": "sortowanie",
     "question": "[Zad. 5 – sortowanie] Do każdego z poniższych algorytmów (wersja standardowa) proszę podać jego złożoność czasową w najlepszym przypadku: sortowanie przez wybieranie, sortowanie przez scalanie, sortowanie szybkie, sortowanie przez wstawianie.",
     "image": "",
     "answers": [
@@ -506,6 +529,7 @@
     ]
   },
   {
+    "topic": "haszowanie",
     "question": "[Zad. 6 – haszowanie] Proszę wstawić kolejno klucze k: 3, 35, 41, 43, 49, 27, 42, 53, 54 do tablicy haszującej o rozmiarze m = 13, korzystając z funkcji haszującej dzielenia modularnego oraz z metody rozwiązywania kolizji przez próbkowanie liniowe. Podaj funkcję haszującą i końcową zawartość tablicy (indeksy 0…12, X – puste miejsce).",
     "image": "",
     "answers": [
@@ -528,6 +552,7 @@
     ]
   },
   {
+    "topic": "BST",
     "question": "[Zad. 7 – BST] Drzewo BST utworzono przez wstawienie do niego, kolejno, węzłów o wartościach: 14, 28, 11, 25, 13, 3, 37, 16, 8, 29. Jak wygląda to drzewo (zapis PREORDER)?",
     "image": "",
     "answers": [
@@ -550,6 +575,7 @@
     ]
   },
   {
+    "topic": "BST",
     "question": "[Zad. 7 – BST] Drzewo BST utworzono przez wstawienie, kolejno: 14, 28, 11, 25, 13, 3, 37, 16, 8, 29. Ile liści jest w drzewie, który węzeł jest poprzednikiem węzła 14 i czy drzewo wynikowe jest zrównoważone?",
     "image": "",
     "answers": [
@@ -572,6 +598,7 @@
     ]
   },
   {
+    "topic": "kopiec",
     "question": "[Zad. 8 – kopiec] Zestaw 11: dla poniższych stwierdzeń dotyczących kopca typu minimum zaznacz te, które są PRAWDZIWE:",
     "image": "",
     "answers": [
@@ -594,6 +621,7 @@
     ]
   },
   {
+    "topic": "BFS",
     "question": "[Zad. 9 – BFS] Proszę wypisać węzły grafu skierowanego G, reprezentowanego listą sąsiedztwa: A -> G F B; B -> C A E; C -> A D E; D -> A; E -> B D; F -> A E; G -> C B A, w kolejności, w jakiej zostaną odwiedzone w trakcie wykonania algorytmu BFS. Dla każdego węzła podaj węzeł, z którego został odwiedzony. Start: węzeł D.",
     "image": "",
     "answers": [
@@ -616,6 +644,7 @@
     ]
   },
   {
+    "topic": "kopiec",
     "question": "[Zad. dodatkowe – kopiec] Do kopca typu maksimum [28, 19, 26, 11, 9, 16, 18, 8] wstawiono (INSERT) wartość 43. Wynik:",
     "image": "",
     "answers": [
@@ -638,6 +667,7 @@
     ]
   },
   {
+    "topic": "wyszukiwanie",
     "question": "[Zad. 1 – wyszukiwanie] Jaka jest maksymalna liczba porównań z elementami tablicy w wyszukiwaniu binarnym dla n = 1 000 elementów?",
     "image": "",
     "answers": [
@@ -660,6 +690,7 @@
     ]
   },
   {
+    "topic": "listy",
     "question": "[Zad. 2 – listy] Operacją jednokierunkowej listy wiązanej ze wskaźnikiem TYLKO do pierwszego elementu, której złożoność czasowa zależy od długości tej listy, jest:",
     "image": "",
     "answers": [
@@ -690,6 +721,7 @@
     ]
   },
   {
+    "topic": "stos",
     "question": "[Zad. 3 – stos] Zakładając, że dany jest stos o pojemności 5, proszę podać jego stan po wykonaniu sekwencji operacji: push(4), pop(), push(1), push(8), pop(), pop(), push(1), push(2), pop(), push(3), push(2). Wynik zaczynając od wartości na wierzchołku stosu.",
     "image": "",
     "answers": [
@@ -712,6 +744,7 @@
     ]
   },
   {
+    "topic": "złożoność operacji",
     "question": "[Zad. 4 – złożoność operacji] Złożoność czasowa standardowo realizowanych operacji insert i delete-max dla kolejki priorytetowej opartej na liście uporządkowanej (wg priorytetu, maksimum na początku) o rozmiarze n wynosi:",
     "image": "",
     "answers": [
@@ -734,6 +767,7 @@
     ]
   },
   {
+    "topic": "sortowanie",
     "question": "[Zad. 5 – sortowanie] Do każdego z poniższych algorytmów (wersja standardowa) proszę podać jego złożoność czasową w najlepszym przypadku: sortowanie przez scalanie, sortowanie przez wybieranie, sortowanie przez wstawianie, sortowanie szybkie.",
     "image": "",
     "answers": [
@@ -756,6 +790,7 @@
     ]
   },
   {
+    "topic": "haszowanie",
     "question": "[Zad. 6 – haszowanie] Proszę wstawić kolejno klucze k: 32, 31, 5, 6, 23, 3, 42, 16 do tablicy haszującej o rozmiarze m = 11, korzystając z funkcji haszującej dzielenia modularnego oraz z metody rozwiązywania kolizji przez próbkowanie liniowe. Podaj funkcję haszującą i końcową zawartość tablicy (indeksy 0…10, X – puste miejsce).",
     "image": "",
     "answers": [
@@ -778,6 +813,7 @@
     ]
   },
   {
+    "topic": "BST",
     "question": "[Zad. 7 – BST] Drzewo BST utworzono przez wstawienie do niego, kolejno, węzłów o wartościach: 15, 4, 3, 26, 40, 8, 2, 21, 25, 30. Jak wygląda to drzewo (zapis PREORDER)?",
     "image": "",
     "answers": [
@@ -800,6 +836,7 @@
     ]
   },
   {
+    "topic": "BST",
     "question": "[Zad. 7 – BST] Drzewo BST utworzono przez wstawienie, kolejno: 15, 4, 3, 26, 40, 8, 2, 21, 25, 30. Ile liści jest w drzewie, który węzeł jest następnikiem węzła 15 i czy drzewo wynikowe jest zrównoważone?",
     "image": "",
     "answers": [
@@ -822,6 +859,7 @@
     ]
   },
   {
+    "topic": "kopiec",
     "question": "[Zad. 8 – kopiec] Zestaw 1: dla poniższych stwierdzeń dotyczących kopca typu maksimum zaznacz te, które są PRAWDZIWE:",
     "image": "",
     "answers": [
@@ -848,6 +886,7 @@
     ]
   },
   {
+    "topic": "DFS",
     "question": "[Zad. 9 – DFS] Proszę wypisać węzły grafu skierowanego G, reprezentowanego listą sąsiedztwa: A -> F; B -> A; C -> B; D -> B A C; E -> D F; F -> B E D, w kolejności, w jakiej zostaną odwiedzone w trakcie wykonania algorytmu DFS. Dla każdego węzła podaj węzeł, z którego został odwiedzony. Start: węzeł D.",
     "image": "",
     "answers": [
@@ -870,6 +909,7 @@
     ]
   },
   {
+    "topic": "AVL",
     "question": "[Zad. dodatkowe – AVL] Do pustego drzewa AVL wstawiono kolejno: 30, 20, 40, 10, 25, 5. Jakie rotacje wykonano i jak wygląda drzewo (PREORDER)?",
     "image": "",
     "answers": [
@@ -892,6 +932,7 @@
     ]
   },
   {
+    "topic": "wyszukiwanie",
     "question": "[Zad. 1 – wyszukiwanie] Co daje zastosowanie wartownika w wyszukiwaniu liniowym (items[n] = x)?",
     "image": "",
     "answers": [
@@ -914,6 +955,7 @@
     ]
   },
   {
+    "topic": "listy",
     "question": "[Zad. 2 – listy] Operacją cyklicznej dwukierunkowej listy wiązanej z wartownikiem, której złożoność czasowa zależy od długości tej listy, jest:",
     "image": "",
     "answers": [
@@ -944,6 +986,7 @@
     ]
   },
   {
+    "topic": "kolejka FIFO",
     "question": "[Zad. 3 – kolejka FIFO] Zakładając, że dana jest kolejka FIFO o pojemności 5, proszę podać jej stan po wykonaniu sekwencji operacji: enqueue(5), dequeue(), enqueue(2), enqueue(4), enqueue(8), enqueue(7), enqueue(3), dequeue(), dequeue(), dequeue(), dequeue(), enqueue(7), enqueue(4), enqueue(5), enqueue(1). Wynik zaczynając od wartości na początku kolejki.",
     "image": "",
     "answers": [
@@ -966,6 +1009,7 @@
     ]
   },
   {
+    "topic": "złożoność operacji",
     "question": "[Zad. 4 – złożoność operacji] Złożoność czasowa standardowo realizowanych operacji enqueue i dequeue dla kolejki FIFO reprezentowanej w oparciu o jednokierunkową listę wiązaną, w której pamiętany jest TYLKO wskaźnik head (enqueue na końcu listy) o rozmiarze n wynosi:",
     "image": "",
     "answers": [
@@ -988,6 +1032,7 @@
     ]
   },
   {
+    "topic": "sortowanie",
     "question": "[Zad. 5 – sortowanie] Do każdego z poniższych algorytmów (wersja standardowa) proszę podać jego złożoność czasową w średnim przypadku: sortowanie szybkie, sortowanie przez scalanie, sortowanie przez zliczanie, sortowanie przez wstawianie.",
     "image": "",
     "answers": [
@@ -1010,6 +1055,7 @@
     ]
   },
   {
+    "topic": "haszowanie",
     "question": "[Zad. 6 – haszowanie] Proszę wstawić kolejno klucze k: 5, 40, 24, 51, 43, 7, 9, 45 do tablicy haszującej o rozmiarze m = 11, korzystając z funkcji haszującej dzielenia modularnego oraz z metody rozwiązywania kolizji przez próbkowanie liniowe. Podaj funkcję haszującą i końcową zawartość tablicy (indeksy 0…10, X – puste miejsce).",
     "image": "",
     "answers": [
@@ -1032,6 +1078,7 @@
     ]
   },
   {
+    "topic": "BST",
     "question": "[Zad. 7 – BST] Drzewo BST utworzono przez wstawienie do niego, kolejno, węzłów o wartościach: 21, 26, 29, 28, 1, 2, 7, 40, 14, 39. Jak wygląda to drzewo (zapis PREORDER)?",
     "image": "",
     "answers": [
@@ -1054,6 +1101,7 @@
     ]
   },
   {
+    "topic": "BST",
     "question": "[Zad. 7 – BST] Drzewo BST utworzono przez wstawienie, kolejno: 21, 26, 29, 28, 1, 2, 7, 40, 14, 39. Ile liści jest w drzewie, który węzeł jest następnikiem węzła 21 i czy drzewo wynikowe jest zrównoważone?",
     "image": "",
     "answers": [
@@ -1076,6 +1124,7 @@
     ]
   },
   {
+    "topic": "kopiec",
     "question": "[Zad. 8 – kopiec] Zestaw 2: dla poniższych stwierdzeń dotyczących kopca typu maksimum zaznacz te, które są PRAWDZIWE:",
     "image": "",
     "answers": [
@@ -1102,6 +1151,7 @@
     ]
   },
   {
+    "topic": "BFS",
     "question": "[Zad. 9 – BFS] Proszę wypisać węzły grafu skierowanego G, reprezentowanego listą sąsiedztwa: A -> C F E; B -> A F; C -> A; D -> A F B; E -> C; F -> D, w kolejności, w jakiej zostaną odwiedzone w trakcie wykonania algorytmu BFS. Dla każdego węzła podaj węzeł, z którego został odwiedzony. Start: węzeł B.",
     "image": "",
     "answers": [
@@ -1124,6 +1174,7 @@
     ]
   },
   {
+    "topic": "Dijkstra",
     "question": "[Zad. dodatkowe – Dijkstra] Graf skierowany ważony: A→E (1), A→D (8), B→E (2), B→C (8), C→B (3), C→E (1), D→B (3), D→E (9), E→B (8), E→D (3). Algorytm Dijkstry ze źródła A. Najkrótsze odległości d[B], d[C], d[D], d[E] to:",
     "image": "",
     "answers": [
@@ -1146,6 +1197,7 @@
     ]
   },
   {
+    "topic": "wyszukiwanie",
     "question": "[Zad. 1 – wyszukiwanie] Najefektywniejszym algorytmem wyszukiwania w jednokierunkowej, uporządkowanej liście wiązanej jest:",
     "image": "",
     "answers": [
@@ -1168,6 +1220,7 @@
     ]
   },
   {
+    "topic": "listy",
     "question": "[Zad. 2 – listy] Operacją dwukierunkowej listy wiązanej (pozycja k jest dana jako wskaźnik), której złożoność czasowa zależy od długości tej listy, jest:",
     "image": "",
     "answers": [
@@ -1198,6 +1251,7 @@
     ]
   },
   {
+    "topic": "kolejka tablicowa",
     "question": "[Zad. 3 – kolejka tablicowa] Kolejka FIFO w tablicy cyklicznej o pojemności 5 (indeksy 0–4), początkowo head = 0, tail = -1, size = 0, addone(i) = (i+1) % 5. Po operacjach enqueue(7), dequeue(), enqueue(2), enqueue(7), enqueue(6), dequeue(), enqueue(3), enqueue(5), enqueue(4), dequeue(), enqueue(8), dequeue() wartości head, tail i size wynoszą:",
     "image": "",
     "answers": [
@@ -1220,6 +1274,7 @@
     ]
   },
   {
+    "topic": "złożoność operacji",
     "question": "[Zad. 4 – złożoność operacji] Złożoność czasowa standardowo realizowanych operacji insert i delete-max dla kolejki priorytetowej opartej na liście nieuporządkowanej o rozmiarze n wynosi:",
     "image": "",
     "answers": [
@@ -1242,6 +1297,7 @@
     ]
   },
   {
+    "topic": "sortowanie",
     "question": "[Zad. 5 – sortowanie] Do każdego z poniższych algorytmów (wersja standardowa) proszę podać jego złożoność czasową w najgorszym przypadku: sortowanie przez kopcowanie, sortowanie przez wstawianie, sortowanie szybkie, sortowanie przez scalanie.",
     "image": "",
     "answers": [
@@ -1264,6 +1320,7 @@
     ]
   },
   {
+    "topic": "haszowanie",
     "question": "[Zad. 6 – haszowanie] Proszę wstawić kolejno klucze k: 52, 48, 36, 23, 57, 58 do tablicy haszującej o rozmiarze m = 7, korzystając z funkcji haszującej dzielenia modularnego oraz z metody rozwiązywania kolizji przez próbkowanie liniowe. Podaj funkcję haszującą i końcową zawartość tablicy (indeksy 0…6, X – puste miejsce).",
     "image": "",
     "answers": [
@@ -1286,6 +1343,7 @@
     ]
   },
   {
+    "topic": "BST",
     "question": "[Zad. 7 – BST] Drzewo BST utworzono przez wstawienie do niego, kolejno, węzłów o wartościach: 16, 24, 9, 5, 4, 12, 14, 38, 27, 39. Jak wygląda to drzewo (zapis PREORDER)?",
     "image": "",
     "answers": [
@@ -1308,6 +1366,7 @@
     ]
   },
   {
+    "topic": "BST",
     "question": "[Zad. 7 – BST] Drzewo BST utworzono przez wstawienie, kolejno: 16, 24, 9, 5, 4, 12, 14, 38, 27, 39. Ile liści jest w drzewie, który węzeł jest następnikiem węzła 16 i czy drzewo wynikowe jest zrównoważone?",
     "image": "",
     "answers": [
@@ -1330,6 +1389,7 @@
     ]
   },
   {
+    "topic": "kopiec",
     "question": "[Zad. 8 – kopiec] Zestaw 10: dla poniższych stwierdzeń dotyczących kopca typu minimum zaznacz te, które są PRAWDZIWE:",
     "image": "",
     "answers": [
@@ -1348,6 +1408,7 @@
     ]
   },
   {
+    "topic": "DFS",
     "question": "[Zad. 9 – DFS] Proszę wypisać węzły grafu skierowanego G, reprezentowanego listą sąsiedztwa: A -> F E; B -> D F; C -> E; D -> E C; E -> F; F -> C B, w kolejności, w jakiej zostaną odwiedzone w trakcie wykonania algorytmu DFS. Dla każdego węzła podaj węzeł, z którego został odwiedzony. Start: węzeł A.",
     "image": "",
     "answers": [
@@ -1370,6 +1431,7 @@
     ]
   },
   {
+    "topic": "sortowanie",
     "question": "[Zad. dodatkowe – sortowanie] Tablica [12, 23, 28, 15, 10, 26, 24] jest sortowana rosnąco przez WSTAWIANIE. Jak wygląda po 3 iteracji(ach) pętli zewnętrznej (i = 1…3)?",
     "image": "",
     "answers": [
@@ -1392,6 +1454,7 @@
     ]
   },
   {
+    "topic": "wyszukiwanie",
     "question": "[Zad. 1 – wyszukiwanie] Jaka jest maksymalna liczba porównań z elementami tablicy w wyszukiwaniu binarnym dla n = 50 elementów?",
     "image": "",
     "answers": [
@@ -1414,6 +1477,7 @@
     ]
   },
   {
+    "topic": "listy",
     "question": "[Zad. 2 – listy] Operacja CLEAR (usunięcie wszystkich elementów) ma złożoność zależną od długości listy dla:",
     "image": "",
     "answers": [
@@ -1432,6 +1496,7 @@
     ]
   },
   {
+    "topic": "kolejka FIFO",
     "question": "[Zad. 3 – kolejka FIFO] Zakładając, że dana jest kolejka FIFO o pojemności 5, proszę podać jej stan po wykonaniu sekwencji operacji: enqueue(5), dequeue(), enqueue(8), dequeue(), enqueue(3), dequeue(), enqueue(4), dequeue(), enqueue(3), enqueue(8), enqueue(6), enqueue(4). Wynik zaczynając od wartości na początku kolejki.",
     "image": "",
     "answers": [
@@ -1450,6 +1515,7 @@
     ]
   },
   {
+    "topic": "złożoność operacji",
     "question": "[Zad. 4 – złożoność operacji] Złożoność czasowa standardowo realizowanych operacji top i clear dla stosu reprezentowanego w oparciu o tablicę o rozmiarze n wynosi:",
     "image": "",
     "answers": [
@@ -1472,6 +1538,7 @@
     ]
   },
   {
+    "topic": "sortowanie",
     "question": "[Zad. 5 – sortowanie] Do każdego z poniższych algorytmów (wersja standardowa) proszę podać jego złożoność czasową w najgorszym przypadku: sortowanie przez scalanie, sortowanie szybkie, sortowanie przez wybieranie, sortowanie przez zamianę (bąbelkowe, wersja klasyczna).",
     "image": "",
     "answers": [
@@ -1494,6 +1561,7 @@
     ]
   },
   {
+    "topic": "haszowanie",
     "question": "[Zad. 6 – haszowanie] Proszę wstawić kolejno klucze k: 31, 21, 52, 1, 47, 33 do tablicy haszującej o rozmiarze m = 7, korzystając z funkcji haszującej dzielenia modularnego oraz z metody rozwiązywania kolizji przez próbkowanie liniowe. Podaj funkcję haszującą i końcową zawartość tablicy (indeksy 0…6, X – puste miejsce).",
     "image": "",
     "answers": [
@@ -1516,6 +1584,7 @@
     ]
   },
   {
+    "topic": "BST",
     "question": "[Zad. 7 – BST] Drzewo BST utworzono przez wstawienie do niego, kolejno, węzłów o wartościach: 26, 9, 32, 2, 28, 14, 16, 38, 21, 5. Jak wygląda to drzewo (zapis PREORDER)?",
     "image": "",
     "answers": [
@@ -1538,6 +1607,7 @@
     ]
   },
   {
+    "topic": "BST",
     "question": "[Zad. 7 – BST] Drzewo BST utworzono przez wstawienie, kolejno: 26, 9, 32, 2, 28, 14, 16, 38, 21, 5. Ile liści jest w drzewie, który węzeł jest poprzednikiem węzła 26 i czy drzewo wynikowe jest zrównoważone?",
     "image": "",
     "answers": [
@@ -1560,6 +1630,7 @@
     ]
   },
   {
+    "topic": "kopiec",
     "question": "[Zad. 8 – kopiec] Zestaw 12: dla poniższych stwierdzeń dotyczących kopca typu minimum zaznacz te, które są PRAWDZIWE:",
     "image": "",
     "answers": [
@@ -1586,6 +1657,7 @@
     ]
   },
   {
+    "topic": "DFS",
     "question": "[Zad. 9 – DFS] Proszę wypisać węzły grafu skierowanego G, reprezentowanego listą sąsiedztwa: A -> B; B -> F; C -> E A; D -> F; E -> F B D; F -> C, w kolejności, w jakiej zostaną odwiedzone w trakcie wykonania algorytmu DFS. Dla każdego węzła podaj węzeł, z którego został odwiedzony. Start: węzeł F.",
     "image": "",
     "answers": [
@@ -1608,6 +1680,7 @@
     ]
   },
   {
+    "topic": "sortowanie",
     "question": "[Zad. dodatkowe – sortowanie] Tablica [22, 5, 16, 10, 2, 11, 23] jest sortowana rosnąco przez WSTAWIANIE. Jak wygląda po 2 iteracji(ach) pętli zewnętrznej (i = 1…2)?",
     "image": "",
     "answers": [
@@ -1630,6 +1703,7 @@
     ]
   },
   {
+    "topic": "wyszukiwanie",
     "question": "[Zad. 1 – wyszukiwanie] Jaka jest maksymalna liczba porównań z elementami tablicy w wyszukiwaniu binarnym dla n = 100 elementów?",
     "image": "",
     "answers": [
@@ -1652,6 +1726,7 @@
     ]
   },
   {
+    "topic": "listy",
     "question": "[Zad. 2 – listy] Operacją listy tablicowej (pamiętany tail, pojemność wystarczająca), której złożoność czasowa zależy od długości tej listy, jest:",
     "image": "",
     "answers": [
@@ -1682,6 +1757,7 @@
     ]
   },
   {
+    "topic": "stos",
     "question": "[Zad. 3 – stos] Zakładając, że dany jest stos o pojemności 5, proszę podać jego stan po wykonaniu sekwencji operacji: push(7), push(8), push(5), pop(), pop(), pop(), push(6), push(2), pop(), push(7), push(7), push(4), push(8). Wynik zaczynając od wartości na wierzchołku stosu.",
     "image": "",
     "answers": [
@@ -1704,6 +1780,7 @@
     ]
   },
   {
+    "topic": "złożoność operacji",
     "question": "[Zad. 4 – złożoność operacji] Złożoność czasowa standardowo realizowanych operacji insert i delete-max dla kolejki priorytetowej opartej na kopcu binarnym o rozmiarze n wynosi:",
     "image": "",
     "answers": [
@@ -1726,6 +1803,7 @@
     ]
   },
   {
+    "topic": "sortowanie",
     "question": "[Zad. 5 – sortowanie] Do każdego z poniższych algorytmów (wersja standardowa) proszę podać jego złożoność czasową w średnim przypadku: sortowanie przez kopcowanie, sortowanie szybkie, sortowanie przez zamianę (bąbelkowe, wersja klasyczna), sortowanie przez scalanie.",
     "image": "",
     "answers": [
@@ -1748,6 +1826,7 @@
     ]
   },
   {
+    "topic": "haszowanie",
     "question": "[Zad. 6 – haszowanie] Proszę wstawić kolejno klucze k: 41, 1, 30, 35, 23, 16 do tablicy haszującej o rozmiarze m = 7, korzystając z funkcji haszującej dzielenia modularnego oraz z metody rozwiązywania kolizji przez próbkowanie liniowe. Podaj funkcję haszującą i końcową zawartość tablicy (indeksy 0…6, X – puste miejsce).",
     "image": "",
     "answers": [
@@ -1770,6 +1849,7 @@
     ]
   },
   {
+    "topic": "BST",
     "question": "[Zad. 7 – BST] Drzewo BST utworzono przez wstawienie do niego, kolejno, węzłów o wartościach: 24, 36, 11, 14, 37, 32, 21, 12, 26, 1. Jak wygląda to drzewo (zapis PREORDER)?",
     "image": "",
     "answers": [
@@ -1792,6 +1872,7 @@
     ]
   },
   {
+    "topic": "BST",
     "question": "[Zad. 7 – BST] Drzewo BST utworzono przez wstawienie, kolejno: 24, 36, 11, 14, 37, 32, 21, 12, 26, 1. Ile liści jest w drzewie, który węzeł jest następnikiem węzła 24 i czy drzewo wynikowe jest zrównoważone?",
     "image": "",
     "answers": [
@@ -1814,6 +1895,7 @@
     ]
   },
   {
+    "topic": "kopiec",
     "question": "[Zad. 8 – kopiec] Zestaw 6: dla poniższych stwierdzeń dotyczących kopca typu maksimum zaznacz te, które są PRAWDZIWE:",
     "image": "",
     "answers": [
@@ -1836,6 +1918,7 @@
     ]
   },
   {
+    "topic": "BFS",
     "question": "[Zad. 9 – BFS] Proszę wypisać węzły grafu skierowanego G, reprezentowanego listą sąsiedztwa: A -> F; B -> E A; C -> G B; D -> G A; E -> D; F -> C D; G -> E, w kolejności, w jakiej zostaną odwiedzone w trakcie wykonania algorytmu BFS. Dla każdego węzła podaj węzeł, z którego został odwiedzony. Start: węzeł A.",
     "image": "",
     "answers": [
@@ -1858,6 +1941,7 @@
     ]
   },
   {
+    "topic": "wyszukiwanie wzorca",
     "question": "[Zad. dodatkowe – wyszukiwanie wzorca] Uproszczony Boyer–Moore: tablica bc[] (skrajnie prawe wystąpienie znaku we wzorcu, -1 gdy brak) dla wzorca \"babab\":",
     "image": "",
     "answers": [
@@ -1876,6 +1960,7 @@
     ]
   },
   {
+    "topic": "wyszukiwanie",
     "question": "[Zad. 1 – wyszukiwanie] Najefektywniejszym algorytmem wyszukiwania w NIEUPORZĄDKOWANEJ tablicy jest:",
     "image": "",
     "answers": [
@@ -1898,6 +1983,7 @@
     ]
   },
   {
+    "topic": "listy",
     "question": "[Zad. 2 – listy] Operacją dwukierunkowej listy wiązanej ze wskaźnikiem TYLKO do pierwszego elementu (lista niecykliczna), której złożoność czasowa zależy od długości tej listy, jest:",
     "image": "",
     "answers": [
@@ -1928,6 +2014,7 @@
     ]
   },
   {
+    "topic": "kolejka tablicowa",
     "question": "[Zad. 3 – kolejka tablicowa] Kolejka FIFO w tablicy cyklicznej o pojemności 5 (indeksy 0–4), początkowo head = 0, tail = -1, size = 0, addone(i) = (i+1) % 5. Po operacjach enqueue(6), enqueue(3), enqueue(8), enqueue(1), enqueue(3), dequeue(), enqueue(3), dequeue(), enqueue(7), dequeue() wartości head, tail i size wynoszą:",
     "image": "",
     "answers": [
@@ -1950,6 +2037,7 @@
     ]
   },
   {
+    "topic": "złożoność operacji",
     "question": "[Zad. 4 – złożoność operacji] Złożoność czasowa standardowo realizowanych operacji push i pop dla stosu na jednokierunkowej liście wiązanej, w której – nietypowo – wierzchołek stosu jest na KOŃCU listy (pamiętany tail) o rozmiarze n wynosi:",
     "image": "",
     "answers": [
@@ -1972,6 +2060,7 @@
     ]
   },
   {
+    "topic": "sortowanie",
     "question": "[Zad. 5 – sortowanie] Do każdego z poniższych algorytmów (wersja standardowa) proszę podać jego złożoność czasową w średnim przypadku: sortowanie przez wstawianie, sortowanie przez zamianę (bąbelkowe, wersja klasyczna), sortowanie przez kopcowanie, sortowanie przez scalanie.",
     "image": "",
     "answers": [
@@ -1994,6 +2083,7 @@
     ]
   },
   {
+    "topic": "haszowanie",
     "question": "[Zad. 6 – haszowanie] Proszę wstawić kolejno klucze k: 7, 36, 48, 15, 41, 54 do tablicy haszującej o rozmiarze m = 7, korzystając z funkcji haszującej dzielenia modularnego oraz z metody rozwiązywania kolizji przez próbkowanie liniowe. Podaj funkcję haszującą i końcową zawartość tablicy (indeksy 0…6, X – puste miejsce).",
     "image": "",
     "answers": [
@@ -2016,6 +2106,7 @@
     ]
   },
   {
+    "topic": "BST",
     "question": "[Zad. 7 – BST] Drzewo BST utworzono przez wstawienie do niego, kolejno, węzłów o wartościach: 21, 31, 10, 40, 15, 5, 26, 25, 6, 27. Jak wygląda to drzewo (zapis PREORDER)?",
     "image": "",
     "answers": [
@@ -2038,6 +2129,7 @@
     ]
   },
   {
+    "topic": "BST",
     "question": "[Zad. 7 – BST] Drzewo BST utworzono przez wstawienie, kolejno: 21, 31, 10, 40, 15, 5, 26, 25, 6, 27. Ile liści jest w drzewie, który węzeł jest następnikiem węzła 21 i czy drzewo wynikowe jest zrównoważone?",
     "image": "",
     "answers": [
@@ -2060,6 +2152,7 @@
     ]
   },
   {
+    "topic": "kopiec",
     "question": "[Zad. 8 – kopiec] Zestaw 10: dla poniższych stwierdzeń dotyczących kopca typu maksimum zaznacz te, które są PRAWDZIWE:",
     "image": "",
     "answers": [
@@ -2082,6 +2175,7 @@
     ]
   },
   {
+    "topic": "BFS",
     "question": "[Zad. 9 – BFS] Proszę wypisać węzły grafu skierowanego G, reprezentowanego listą sąsiedztwa: A -> B F C; B -> A C; C -> D E B; D -> B A F; E -> F C; F -> C A, w kolejności, w jakiej zostaną odwiedzone w trakcie wykonania algorytmu BFS. Dla każdego węzła podaj węzeł, z którego został odwiedzony. Start: węzeł E.",
     "image": "",
     "answers": [
@@ -2104,6 +2198,7 @@
     ]
   },
   {
+    "topic": "AVL",
     "question": "[Zad. dodatkowe – AVL] Do pustego drzewa AVL wstawiono kolejno: 5, 9, 14. Jakie rotacje wykonano i jak wygląda drzewo (PREORDER)?",
     "image": "",
     "answers": [
@@ -2126,6 +2221,7 @@
     ]
   },
   {
+    "topic": "wyszukiwanie",
     "question": "[Zad. 1 – wyszukiwanie] Dla których struktur danych wyszukiwanie binarne NIE ma sensu (nie da złożoności O(log n))?",
     "image": "",
     "answers": [
@@ -2148,6 +2244,7 @@
     ]
   },
   {
+    "topic": "listy",
     "question": "[Zad. 2 – listy] Operacją jednokierunkowej listy wiązanej (pozycja k jest dana jako wskaźnik), której złożoność czasowa zależy od długości tej listy, jest:",
     "image": "",
     "answers": [
@@ -2178,6 +2275,7 @@
     ]
   },
   {
+    "topic": "kolejka FIFO",
     "question": "[Zad. 3 – kolejka FIFO] Zakładając, że dana jest kolejka FIFO o pojemności 5, proszę podać jej stan po wykonaniu sekwencji operacji: enqueue(8), dequeue(), enqueue(4), enqueue(1), enqueue(9), enqueue(8), enqueue(1), dequeue(), enqueue(8), dequeue(), enqueue(9), dequeue(), enqueue(2), dequeue(), dequeue(). Wynik zaczynając od wartości na początku kolejki.",
     "image": "",
     "answers": [
@@ -2200,6 +2298,7 @@
     ]
   },
   {
+    "topic": "złożoność operacji",
     "question": "[Zad. 4 – złożoność operacji] Złożoność czasowa standardowo realizowanych operacji push i pop dla stosu reprezentowanego w oparciu o tablicę o rozmiarze n wynosi:",
     "image": "",
     "answers": [
@@ -2222,6 +2321,7 @@
     ]
   },
   {
+    "topic": "sortowanie",
     "question": "[Zad. 5 – sortowanie] Do każdego z poniższych algorytmów (wersja standardowa) proszę podać jego złożoność czasową w najgorszym przypadku: sortowanie przez wybieranie, sortowanie przez zliczanie, sortowanie przez wstawianie, sortowanie przez zamianę (bąbelkowe, wersja klasyczna).",
     "image": "",
     "answers": [
@@ -2244,6 +2344,7 @@
     ]
   },
   {
+    "topic": "haszowanie",
     "question": "[Zad. 6 – haszowanie] Klucze 39, 11, 36, 48, 47, 19 wstawiono kolejno do tablicy m = 7, h(k) = k mod 7, próbkowanie liniowe. Ile łącznie slotów sprawdzono (licząc także slot, do którego klucz trafił)?",
     "image": "",
     "answers": [
@@ -2266,6 +2367,7 @@
     ]
   },
   {
+    "topic": "BST",
     "question": "[Zad. 7 – BST] Drzewo BST utworzono przez wstawienie do niego, kolejno, węzłów o wartościach: 16, 4, 19, 8, 40, 39, 23, 35, 1, 31. Jak wygląda to drzewo (zapis PREORDER)?",
     "image": "",
     "answers": [
@@ -2288,6 +2390,7 @@
     ]
   },
   {
+    "topic": "BST",
     "question": "[Zad. 7 – BST] Drzewo BST utworzono przez wstawienie, kolejno: 16, 4, 19, 8, 40, 39, 23, 35, 1, 31. Ile liści jest w drzewie, który węzeł jest poprzednikiem węzła 16 i czy drzewo wynikowe jest zrównoważone?",
     "image": "",
     "answers": [
@@ -2310,6 +2413,7 @@
     ]
   },
   {
+    "topic": "kopiec",
     "question": "[Zad. 8 – kopiec] Zestaw 7: dla poniższych stwierdzeń dotyczących kopca typu maksimum zaznacz te, które są PRAWDZIWE:",
     "image": "",
     "answers": [
@@ -2336,6 +2440,7 @@
     ]
   },
   {
+    "topic": "DFS",
     "question": "[Zad. 9 – DFS] Proszę wypisać węzły grafu skierowanego G, reprezentowanego listą sąsiedztwa: A -> E F; B -> A G; C -> E D; D -> F; E -> A B; F -> G A; G -> D, w kolejności, w jakiej zostaną odwiedzone w trakcie wykonania algorytmu DFS. Dla każdego węzła podaj węzeł, z którego został odwiedzony. Start: węzeł C.",
     "image": "",
     "answers": [
@@ -2358,6 +2463,7 @@
     ]
   },
   {
+    "topic": "wyszukiwanie wzorca",
     "question": "[Zad. dodatkowe – wyszukiwanie wzorca] Uproszczony Boyer–Moore: tablica bc[] (skrajnie prawe wystąpienie znaku we wzorcu, -1 gdy brak) dla wzorca \"kajak\":",
     "image": "",
     "answers": [
@@ -2376,6 +2482,7 @@
     ]
   },
   {
+    "topic": "wyszukiwanie",
     "question": "[Zad. 1 – wyszukiwanie] Tablica jest posortowana rosnąco, ale wartości rosną bardzo nierównomiernie (np. 1, 2, 4, 8, …, 2^k). Najefektywniejszym (w ogólności) wyborem jest:",
     "image": "",
     "answers": [
@@ -2398,6 +2505,7 @@
     ]
   },
   {
+    "topic": "listy",
     "question": "[Zad. 2 – listy] Operacją listy tablicowej (pozycja k jest dana jako indeks, k nie jest ostatnią pozycją), której złożoność czasowa zależy od długości tej listy, jest:",
     "image": "",
     "answers": [
@@ -2428,6 +2536,7 @@
     ]
   },
   {
+    "topic": "kolejka FIFO",
     "question": "[Zad. 3 – kolejka FIFO] Zakładając, że dana jest kolejka FIFO o pojemności 5, proszę podać jej stan po wykonaniu sekwencji operacji: enqueue(7), enqueue(5), enqueue(8), enqueue(8), enqueue(7), dequeue(), dequeue(), enqueue(6), dequeue(), enqueue(8), dequeue(), enqueue(2), dequeue(). Wynik zaczynając od wartości na początku kolejki.",
     "image": "",
     "answers": [
@@ -2450,6 +2559,7 @@
     ]
   },
   {
+    "topic": "złożoność operacji",
     "question": "[Zad. 4 – złożoność operacji] Złożoność czasowa standardowo realizowanych operacji enqueue i dequeue dla kolejki FIFO reprezentowanej w oparciu o tablicę cykliczną o rozmiarze n wynosi:",
     "image": "",
     "answers": [
@@ -2472,6 +2582,7 @@
     ]
   },
   {
+    "topic": "sortowanie",
     "question": "[Zad. 5 – sortowanie] Do każdego z poniższych algorytmów (wersja standardowa) proszę podać jego złożoność czasową w najlepszym przypadku: sortowanie przez zliczanie, sortowanie przez scalanie, sortowanie szybkie, sortowanie przez kopcowanie.",
     "image": "",
     "answers": [
@@ -2494,6 +2605,7 @@
     ]
   },
   {
+    "topic": "haszowanie",
     "question": "[Zad. 6 – haszowanie] Proszę wstawić kolejno klucze k: 26, 50, 36, 19, 14 do tablicy haszującej o rozmiarze m = 7, korzystając z funkcji haszującej dzielenia modularnego oraz z metody rozwiązywania kolizji przez próbkowanie liniowe. Podaj funkcję haszującą i końcową zawartość tablicy (indeksy 0…6, X – puste miejsce).",
     "image": "",
     "answers": [
@@ -2516,6 +2628,7 @@
     ]
   },
   {
+    "topic": "BST",
     "question": "[Zad. 7 – BST] Drzewo BST utworzono przez wstawienie do niego, kolejno, węzłów o wartościach: 16, 8, 7, 11, 27, 34, 18, 14, 5, 39. Jak wygląda to drzewo (zapis PREORDER)?",
     "image": "",
     "answers": [
@@ -2538,6 +2651,7 @@
     ]
   },
   {
+    "topic": "BST",
     "question": "[Zad. 7 – BST] Drzewo BST utworzono przez wstawienie, kolejno: 16, 8, 7, 11, 27, 34, 18, 14, 5, 39. Ile liści jest w drzewie, który węzeł jest następnikiem węzła 16 i czy drzewo wynikowe jest zrównoważone?",
     "image": "",
     "answers": [
@@ -2560,6 +2674,7 @@
     ]
   },
   {
+    "topic": "kopiec",
     "question": "[Zad. 8 – kopiec] Zestaw 1: dla poniższych stwierdzeń dotyczących kopca typu minimum zaznacz te, które są PRAWDZIWE:",
     "image": "",
     "answers": [
@@ -2582,6 +2697,7 @@
     ]
   },
   {
+    "topic": "BFS",
     "question": "[Zad. 9 – BFS] Proszę wypisać węzły grafu skierowanego G, reprezentowanego listą sąsiedztwa: A -> E D; B -> C F; C -> D; D -> B E; E -> F D; F -> C, w kolejności, w jakiej zostaną odwiedzone w trakcie wykonania algorytmu BFS. Dla każdego węzła podaj węzeł, z którego został odwiedzony. Start: węzeł A.",
     "image": "",
     "answers": [
@@ -2604,6 +2720,7 @@
     ]
   },
   {
+    "topic": "wyszukiwanie wzorca",
     "question": "[Zad. dodatkowe – wyszukiwanie wzorca] Uproszczony Boyer–Moore: tablica bc[] (skrajnie prawe wystąpienie znaku we wzorcu, -1 gdy brak) dla wzorca \"ABCAB\":",
     "image": "",
     "answers": [
@@ -2626,6 +2743,7 @@
     ]
   },
   {
+    "topic": "wyszukiwanie",
     "question": "[Zad. 1 – wyszukiwanie] Jaka jest maksymalna liczba porównań z elementami tablicy w wyszukiwaniu binarnym dla n = 1 000 000 elementów?",
     "image": "",
     "answers": [
@@ -2648,6 +2766,7 @@
     ]
   },
   {
+    "topic": "kolejka tablicowa",
     "question": "[Zad. 3 – kolejka tablicowa] Kolejka FIFO w tablicy cyklicznej o pojemności 5 (indeksy 0–4), początkowo head = 0, tail = -1, size = 0, addone(i) = (i+1) % 5. Po operacjach enqueue(7), enqueue(9), enqueue(5), dequeue(), enqueue(7), enqueue(3), dequeue(), enqueue(1), dequeue(), enqueue(8) wartości head, tail i size wynoszą:",
     "image": "",
     "answers": [
@@ -2670,6 +2789,7 @@
     ]
   },
   {
+    "topic": "złożoność operacji",
     "question": "[Zad. 4 – złożoność operacji] Złożoność czasowa standardowo realizowanych operacji top i clear dla stosu reprezentowanego w oparciu o jednokierunkową listę wiązaną o rozmiarze n wynosi:",
     "image": "",
     "answers": [
@@ -2692,6 +2812,7 @@
     ]
   },
   {
+    "topic": "sortowanie",
     "question": "[Zad. 5 – sortowanie] Do każdego z poniższych algorytmów (wersja standardowa) proszę podać jego złożoność czasową w średnim przypadku: sortowanie przez kopcowanie, sortowanie przez zamianę (bąbelkowe, wersja klasyczna), sortowanie szybkie, sortowanie przez zliczanie.",
     "image": "",
     "answers": [
@@ -2714,6 +2835,7 @@
     ]
   },
   {
+    "topic": "haszowanie",
     "question": "[Zad. 6 – haszowanie] Proszę wstawić kolejno klucze k: 13, 22, 50, 29, 26 do tablicy haszującej o rozmiarze m = 7, korzystając z funkcji haszującej dzielenia modularnego oraz z metody rozwiązywania kolizji przez próbkowanie liniowe. Podaj funkcję haszującą i końcową zawartość tablicy (indeksy 0…6, X – puste miejsce).",
     "image": "",
     "answers": [
@@ -2736,6 +2858,7 @@
     ]
   },
   {
+    "topic": "BST",
     "question": "[Zad. 7 – BST] Drzewo BST utworzono przez wstawienie do niego, kolejno, węzłów o wartościach: 18, 26, 25, 10, 33, 6, 36, 16, 29, 14. Jak wygląda to drzewo (zapis PREORDER)?",
     "image": "",
     "answers": [
@@ -2758,6 +2881,7 @@
     ]
   },
   {
+    "topic": "BST",
     "question": "[Zad. 7 – BST] Drzewo BST utworzono przez wstawienie, kolejno: 18, 26, 25, 10, 33, 6, 36, 16, 29, 14. Ile liści jest w drzewie, który węzeł jest następnikiem węzła 18 i czy drzewo wynikowe jest zrównoważone?",
     "image": "",
     "answers": [
@@ -2780,6 +2904,7 @@
     ]
   },
   {
+    "topic": "kopiec",
     "question": "[Zad. 8 – kopiec] Zestaw 4: dla poniższych stwierdzeń dotyczących kopca typu maksimum zaznacz te, które są PRAWDZIWE:",
     "image": "",
     "answers": [
@@ -2798,6 +2923,7 @@
     ]
   },
   {
+    "topic": "BFS",
     "question": "[Zad. 9 – BFS] Proszę wypisać węzły grafu skierowanego G, reprezentowanego listą sąsiedztwa: A -> B; B -> C; C -> A E D; D -> F A; E -> F D A; F -> B E, w kolejności, w jakiej zostaną odwiedzone w trakcie wykonania algorytmu BFS. Dla każdego węzła podaj węzeł, z którego został odwiedzony. Start: węzeł C.",
     "image": "",
     "answers": [
@@ -2820,6 +2946,7 @@
     ]
   },
   {
+    "topic": "kopiec",
     "question": "[Zad. dodatkowe – kopiec] Z kopca typu maksimum [38, 37, 13, 35, 3, 11, 5, 31] usunięto maksimum (DELETE-MAX). Wynik:",
     "image": "",
     "answers": [
@@ -2838,6 +2965,7 @@
     ]
   },
   {
+    "topic": "wyszukiwanie",
     "question": "[Zad. 1 – wyszukiwanie] Algorytm wyszukiwania binarnego działa POPRAWNIE tylko wtedy, gdy dane są:",
     "image": "",
     "answers": [
@@ -2860,6 +2988,7 @@
     ]
   },
   {
+    "topic": "kolejka FIFO",
     "question": "[Zad. 3 – kolejka FIFO] Zakładając, że dana jest kolejka FIFO o pojemności 5, proszę podać jej stan po wykonaniu sekwencji operacji: enqueue(5), enqueue(8), enqueue(4), enqueue(6), dequeue(), dequeue(), enqueue(1), enqueue(8), enqueue(7), dequeue(), enqueue(1), dequeue(). Wynik zaczynając od wartości na początku kolejki.",
     "image": "",
     "answers": [
@@ -2882,6 +3011,7 @@
     ]
   },
   {
+    "topic": "złożoność operacji",
     "question": "[Zad. 4 – złożoność operacji] Złożoność czasowa standardowo realizowanych operacji enqueue i dequeue dla kolejki FIFO na jednokierunkowej liście (head i tail), w której – nietypowo – enqueue wstawia na początek listy, a dequeue usuwa z końca o rozmiarze n wynosi:",
     "image": "",
     "answers": [
@@ -2904,6 +3034,7 @@
     ]
   },
   {
+    "topic": "sortowanie",
     "question": "[Zad. 5 – sortowanie] Do każdego z poniższych algorytmów (wersja standardowa) proszę podać jego złożoność czasową w najgorszym przypadku: sortowanie przez scalanie, sortowanie szybkie, sortowanie przez zamianę (bąbelkowe, wersja klasyczna), sortowanie przez wybieranie.",
     "image": "",
     "answers": [
@@ -2926,6 +3057,7 @@
     ]
   },
   {
+    "topic": "haszowanie",
     "question": "[Zad. 6 – haszowanie] Proszę wstawić kolejno klucze k: 58, 43, 4, 53, 54, 40 do tablicy haszującej o rozmiarze m = 7, korzystając z funkcji haszującej dzielenia modularnego oraz z metody rozwiązywania kolizji przez próbkowanie liniowe. Podaj funkcję haszującą i końcową zawartość tablicy (indeksy 0…6, X – puste miejsce).",
     "image": "",
     "answers": [
@@ -2948,6 +3080,7 @@
     ]
   },
   {
+    "topic": "BST",
     "question": "[Zad. 7 – BST] Drzewo BST utworzono przez wstawienie do niego, kolejno, węzłów o wartościach: 19, 4, 14, 30, 9, 25, 26, 24, 3, 29. Jak wygląda to drzewo (zapis PREORDER)?",
     "image": "",
     "answers": [
@@ -2970,6 +3103,7 @@
     ]
   },
   {
+    "topic": "BST",
     "question": "[Zad. 7 – BST] Drzewo BST utworzono przez wstawienie, kolejno: 19, 4, 14, 30, 9, 25, 26, 24, 3, 29. Ile liści jest w drzewie, który węzeł jest następnikiem węzła 19 i czy drzewo wynikowe jest zrównoważone?",
     "image": "",
     "answers": [
@@ -2992,6 +3126,7 @@
     ]
   },
   {
+    "topic": "kopiec",
     "question": "[Zad. 8 – kopiec] Zestaw 8: dla poniższych stwierdzeń dotyczących kopca typu minimum zaznacz te, które są PRAWDZIWE:",
     "image": "",
     "answers": [
@@ -3014,6 +3149,7 @@
     ]
   },
   {
+    "topic": "BFS",
     "question": "[Zad. 9 – BFS] Proszę wypisać węzły grafu skierowanego G, reprezentowanego listą sąsiedztwa: A -> C D; B -> A E F; C -> D F; D -> B A; E -> F B; F -> C B, w kolejności, w jakiej zostaną odwiedzone w trakcie wykonania algorytmu BFS. Dla każdego węzła podaj węzeł, z którego został odwiedzony. Start: węzeł C.",
     "image": "",
     "answers": [
@@ -3036,6 +3172,7 @@
     ]
   },
   {
+    "topic": "kopiec",
     "question": "[Zad. dodatkowe – kopiec] Z kopca typu maksimum [39, 37, 35, 30, 13, 34, 15, 22] usunięto maksimum (DELETE-MAX). Wynik:",
     "image": "",
     "answers": [
@@ -3054,6 +3191,7 @@
     ]
   },
   {
+    "topic": "wyszukiwanie",
     "question": "[Zad. 1 – wyszukiwanie] Tablica 10 000 posortowanych kluczy, których wartości są równomiernie rozłożone (np. kolejne wielokrotności 5). Najefektywniejszym wyborem jest:",
     "image": "",
     "answers": [
@@ -3076,6 +3214,7 @@
     ]
   },
   {
+    "topic": "stos",
     "question": "[Zad. 3 – stos] Zakładając, że dany jest stos o pojemności 5, proszę podać jego stan po wykonaniu sekwencji operacji: push(9), pop(), push(7), pop(), push(2), push(9), push(9), pop(), pop(), push(8), push(1). Wynik zaczynając od wartości na wierzchołku stosu.",
     "image": "",
     "answers": [
@@ -3098,6 +3237,7 @@
     ]
   },
   {
+    "topic": "złożoność operacji",
     "question": "[Zad. 4 – złożoność operacji] Złożoność czasowa standardowo realizowanych operacji enqueue i dequeue dla kolejki FIFO w zwykłej (niecyklicznej) tablicy, w której dequeue usuwa items[0] i przesuwa pozostałe elementy w lewo o rozmiarze n wynosi:",
     "image": "",
     "answers": [
@@ -3120,6 +3260,7 @@
     ]
   },
   {
+    "topic": "sortowanie",
     "question": "[Zad. 5 – sortowanie] Do każdego z poniższych algorytmów (wersja standardowa) proszę podać jego złożoność czasową w średnim przypadku: sortowanie przez kopcowanie, sortowanie przez wybieranie, sortowanie przez zamianę (bąbelkowe, wersja klasyczna), sortowanie przez scalanie.",
     "image": "",
     "answers": [
@@ -3142,6 +3283,7 @@
     ]
   },
   {
+    "topic": "haszowanie",
     "question": "[Zad. 6 – haszowanie] Proszę wstawić kolejno klucze k: 59, 36, 51, 17, 41, 57 do tablicy haszującej o rozmiarze m = 7, korzystając z funkcji haszującej dzielenia modularnego oraz z metody rozwiązywania kolizji przez próbkowanie liniowe. Podaj funkcję haszującą i końcową zawartość tablicy (indeksy 0…6, X – puste miejsce).",
     "image": "",
     "answers": [
@@ -3164,6 +3306,7 @@
     ]
   },
   {
+    "topic": "BST",
     "question": "[Zad. 7 – BST] Drzewo BST utworzono przez wstawienie do niego, kolejno, węzłów o wartościach: 24, 12, 34, 39, 17, 30, 16, 11, 32, 8. Jak wygląda to drzewo (zapis PREORDER)?",
     "image": "",
     "answers": [
@@ -3186,6 +3329,7 @@
     ]
   },
   {
+    "topic": "BST",
     "question": "[Zad. 7 – BST] Drzewo BST utworzono przez wstawienie, kolejno: 24, 12, 34, 39, 17, 30, 16, 11, 32, 8. Ile liści jest w drzewie, który węzeł jest następnikiem węzła 24 i czy drzewo wynikowe jest zrównoważone?",
     "image": "",
     "answers": [
@@ -3208,6 +3352,7 @@
     ]
   },
   {
+    "topic": "kopiec",
     "question": "[Zad. 8 – kopiec] Zestaw 5: dla poniższych stwierdzeń dotyczących kopca typu maksimum zaznacz te, które są PRAWDZIWE:",
     "image": "",
     "answers": [
@@ -3234,6 +3379,7 @@
     ]
   },
   {
+    "topic": "BFS",
     "question": "[Zad. 9 – BFS] Proszę wypisać węzły grafu skierowanego G, reprezentowanego listą sąsiedztwa: A -> D; B -> C; C -> E F; D -> A C; E -> A; F -> C, w kolejności, w jakiej zostaną odwiedzone w trakcie wykonania algorytmu BFS. Dla każdego węzła podaj węzeł, z którego został odwiedzony. Start: węzeł B.",
     "image": "",
     "answers": [
@@ -3256,6 +3402,7 @@
     ]
   },
   {
+    "topic": "AVL",
     "question": "[Zad. dodatkowe – AVL] Do pustego drzewa AVL wstawiono kolejno: 12, 8, 4. Jakie rotacje wykonano i jak wygląda drzewo (PREORDER)?",
     "image": "",
     "answers": [
@@ -3278,6 +3425,7 @@
     ]
   },
   {
+    "topic": "stos",
     "question": "[Zad. 3 – stos] Zakładając, że dany jest stos o pojemności 5, proszę podać jego stan po wykonaniu sekwencji operacji: push(1), pop(), push(5), push(6), push(2), push(5), push(4), pop(), push(3), pop(), pop(), push(1), pop(). Wynik zaczynając od wartości na wierzchołku stosu.",
     "image": "",
     "answers": [
@@ -3300,6 +3448,7 @@
     ]
   },
   {
+    "topic": "sortowanie",
     "question": "[Zad. 5 – sortowanie] Do każdego z poniższych algorytmów (wersja standardowa) proszę podać jego złożoność czasową w najgorszym przypadku: sortowanie przez zliczanie, sortowanie przez wstawianie, sortowanie przez zamianę (bąbelkowe, wersja klasyczna), sortowanie przez kopcowanie.",
     "image": "",
     "answers": [
@@ -3322,6 +3471,7 @@
     ]
   },
   {
+    "topic": "haszowanie",
     "question": "[Zad. 6 – haszowanie] Proszę wstawić kolejno klucze k: 56, 40, 34, 4, 8, 26, 25 do tablicy haszującej o rozmiarze m = 11, korzystając z funkcji haszującej dzielenia modularnego oraz z metody rozwiązywania kolizji przez próbkowanie liniowe. Podaj funkcję haszującą i końcową zawartość tablicy (indeksy 0…10, X – puste miejsce).",
     "image": "",
     "answers": [
@@ -3344,6 +3494,7 @@
     ]
   },
   {
+    "topic": "BST",
     "question": "[Zad. 7 – BST] Drzewo BST utworzono przez wstawienie do niego, kolejno, węzłów o wartościach: 15, 13, 26, 29, 34, 17, 12, 20, 32, 9. Jak wygląda to drzewo (zapis PREORDER)?",
     "image": "",
     "answers": [
@@ -3366,6 +3517,7 @@
     ]
   },
   {
+    "topic": "BST",
     "question": "[Zad. 7 – BST] Drzewo BST utworzono przez wstawienie, kolejno: 15, 13, 26, 29, 34, 17, 12, 20, 32, 9. Ile liści jest w drzewie, który węzeł jest poprzednikiem węzła 15 i czy drzewo wynikowe jest zrównoważone?",
     "image": "",
     "answers": [
@@ -3388,6 +3540,7 @@
     ]
   },
   {
+    "topic": "kopiec",
     "question": "[Zad. 8 – kopiec] Zestaw 12: dla poniższych stwierdzeń dotyczących kopca typu maksimum zaznacz te, które są PRAWDZIWE:",
     "image": "",
     "answers": [
@@ -3406,6 +3559,7 @@
     ]
   },
   {
+    "topic": "DFS",
     "question": "[Zad. 9 – DFS] Proszę wypisać węzły grafu skierowanego G, reprezentowanego listą sąsiedztwa: A -> D; B -> C; C -> B E G; D -> B; E -> C F; F -> C D G; G -> F C A, w kolejności, w jakiej zostaną odwiedzone w trakcie wykonania algorytmu DFS. Dla każdego węzła podaj węzeł, z którego został odwiedzony. Start: węzeł G.",
     "image": "",
     "answers": [
@@ -3428,6 +3582,7 @@
     ]
   },
   {
+    "topic": "kopiec",
     "question": "[Zad. dodatkowe – kopiec] Tablicę [19, 28, 26, 8, 9, 16, 18, 11] zamieniono w kopiec typu maksimum operacją BUILD (top-down dla i = n/2 … 0). Wynik:",
     "image": "",
     "answers": [
@@ -3446,6 +3601,7 @@
     ]
   },
   {
+    "topic": "stos",
     "question": "[Zad. 3 – stos] Zakładając, że dany jest stos o pojemności 5, proszę podać jego stan po wykonaniu sekwencji operacji: push(9), push(4), push(8), pop(), pop(), push(7), pop(), push(2), pop(), push(2), push(3). Wynik zaczynając od wartości na wierzchołku stosu.",
     "image": "",
     "answers": [
@@ -3468,6 +3624,7 @@
     ]
   },
   {
+    "topic": "sortowanie",
     "question": "[Zad. 5 – sortowanie] Do każdego z poniższych algorytmów (wersja standardowa) proszę podać jego złożoność czasową w najgorszym przypadku: sortowanie przez wstawianie, sortowanie szybkie, sortowanie przez zamianę (bąbelkowe, wersja klasyczna), sortowanie przez zliczanie.",
     "image": "",
     "answers": [
@@ -3490,6 +3647,7 @@
     ]
   },
   {
+    "topic": "haszowanie",
     "question": "[Zad. 6 – haszowanie] Klucze 39, 11, 36, 48, 47, 19 wstawiono kolejno do tablicy m = 7, h(k) = k mod 7, metodą łańcuchową (nowy element na początek listy). Jaka jest zawartość niepustych slotów?",
     "image": "",
     "answers": [
@@ -3508,6 +3666,7 @@
     ]
   },
   {
+    "topic": "BST",
     "question": "[Zad. 7 – BST] Drzewo BST utworzono przez wstawienie do niego, kolejno, węzłów o wartościach: 17, 3, 31, 22, 11, 25, 19, 24, 30, 14. Jak wygląda to drzewo (zapis PREORDER)?",
     "image": "",
     "answers": [
@@ -3530,6 +3689,7 @@
     ]
   },
   {
+    "topic": "BST",
     "question": "[Zad. 7 – BST] Drzewo BST utworzono przez wstawienie, kolejno: 17, 3, 31, 22, 11, 25, 19, 24, 30, 14. Ile liści jest w drzewie, który węzeł jest poprzednikiem węzła 17 i czy drzewo wynikowe jest zrównoważone?",
     "image": "",
     "answers": [
@@ -3552,6 +3712,7 @@
     ]
   },
   {
+    "topic": "kopiec",
     "question": "[Zad. 8 – kopiec] Zestaw 2: dla poniższych stwierdzeń dotyczących kopca typu minimum zaznacz te, które są PRAWDZIWE:",
     "image": "",
     "answers": [
@@ -3574,6 +3735,7 @@
     ]
   },
   {
+    "topic": "BFS",
     "question": "[Zad. 9 – BFS] Proszę wypisać węzły grafu skierowanego G, reprezentowanego listą sąsiedztwa: A -> C; B -> D; C -> E A; D -> B A; E -> F; F -> D A, w kolejności, w jakiej zostaną odwiedzone w trakcie wykonania algorytmu BFS. Dla każdego węzła podaj węzeł, z którego został odwiedzony. Start: węzeł F.",
     "image": "",
     "answers": [
@@ -3596,6 +3758,7 @@
     ]
   },
   {
+    "topic": "AVL",
     "question": "[Zad. dodatkowe – AVL] Do pustego drzewa AVL wstawiono kolejno: 50, 40, 30, 20, 10. Jakie rotacje wykonano i jak wygląda drzewo (PREORDER)?",
     "image": "",
     "answers": [
@@ -3618,6 +3781,7 @@
     ]
   },
   {
+    "topic": "kolejka FIFO",
     "question": "[Zad. 3 – kolejka FIFO] Zakładając, że dana jest kolejka FIFO o pojemności 5, proszę podać jej stan po wykonaniu sekwencji operacji: enqueue(7), enqueue(1), dequeue(), dequeue(), enqueue(8), enqueue(2), dequeue(), enqueue(4), enqueue(4), enqueue(1), enqueue(5). Wynik zaczynając od wartości na początku kolejki.",
     "image": "",
     "answers": [
@@ -3640,6 +3804,7 @@
     ]
   },
   {
+    "topic": "sortowanie",
     "question": "[Zad. 5 – sortowanie] Do każdego z poniższych algorytmów (wersja standardowa) proszę podać jego złożoność czasową w średnim przypadku: sortowanie przez kopcowanie, sortowanie przez wstawianie, sortowanie przez wybieranie, sortowanie szybkie.",
     "image": "",
     "answers": [
@@ -3662,6 +3827,7 @@
     ]
   },
   {
+    "topic": "haszowanie",
     "question": "[Zad. 6 – haszowanie] Proszę wstawić kolejno klucze k: 59, 17, 44, 31, 52, 32 do tablicy haszującej o rozmiarze m = 7, korzystając z funkcji haszującej dzielenia modularnego oraz z metody rozwiązywania kolizji przez próbkowanie liniowe. Podaj funkcję haszującą i końcową zawartość tablicy (indeksy 0…6, X – puste miejsce).",
     "image": "",
     "answers": [
@@ -3684,6 +3850,7 @@
     ]
   },
   {
+    "topic": "BST",
     "question": "[Zad. 7 – BST] Drzewo BST utworzono przez wstawienie do niego, kolejno, węzłów o wartościach: 17, 14, 18, 5, 23, 34, 30, 38, 1, 16. Jak wygląda to drzewo (zapis PREORDER)?",
     "image": "",
     "answers": [
@@ -3706,6 +3873,7 @@
     ]
   },
   {
+    "topic": "BST",
     "question": "[Zad. 7 – BST] Drzewo BST utworzono przez wstawienie, kolejno: 17, 14, 18, 5, 23, 34, 30, 38, 1, 16. Ile liści jest w drzewie, który węzeł jest poprzednikiem węzła 17 i czy drzewo wynikowe jest zrównoważone?",
     "image": "",
     "answers": [
@@ -3728,6 +3896,7 @@
     ]
   },
   {
+    "topic": "kopiec",
     "question": "[Zad. 8 – kopiec] Zestaw 5: dla poniższych stwierdzeń dotyczących kopca typu minimum zaznacz te, które są PRAWDZIWE:",
     "image": "",
     "answers": [
@@ -3754,6 +3923,7 @@
     ]
   },
   {
+    "topic": "BFS",
     "question": "[Zad. 9 – BFS] Proszę wypisać węzły grafu skierowanego G, reprezentowanego listą sąsiedztwa: A -> F B; B -> C E; C -> F; D -> C E A; E -> D A; F -> C, w kolejności, w jakiej zostaną odwiedzone w trakcie wykonania algorytmu BFS. Dla każdego węzła podaj węzeł, z którego został odwiedzony. Start: węzeł A.",
     "image": "",
     "answers": [
@@ -3776,6 +3946,7 @@
     ]
   },
   {
+    "topic": "sortowanie",
     "question": "[Zad. dodatkowe – sortowanie] Sortowanie szybkie: wykonano podział (split z wykładu) tablicy [26, 6, 12, 15, 10, 11, 3] z piwotem = skrajnie prawy element (3). Jaki jest wynik podziału i pivotindex?",
     "image": "",
     "answers": [
@@ -3798,6 +3969,7 @@
     ]
   },
   {
+    "topic": "kolejka FIFO",
     "question": "[Zad. 3 – kolejka FIFO] Zakładając, że dana jest kolejka FIFO o pojemności 5, proszę podać jej stan po wykonaniu sekwencji operacji: enqueue(5), enqueue(6), dequeue(), enqueue(9), enqueue(4), enqueue(9), enqueue(5), dequeue(), dequeue(), enqueue(7), enqueue(9). Wynik zaczynając od wartości na początku kolejki.",
     "image": "",
     "answers": [
@@ -3820,6 +3992,7 @@
     ]
   },
   {
+    "topic": "sortowanie",
     "question": "[Zad. 5 – sortowanie] Do każdego z poniższych algorytmów (wersja standardowa) proszę podać jego złożoność czasową w średnim przypadku: sortowanie przez wstawianie, sortowanie przez wybieranie, sortowanie szybkie, sortowanie przez zamianę (bąbelkowe, wersja klasyczna).",
     "image": "",
     "answers": [
@@ -3842,6 +4015,7 @@
     ]
   },
   {
+    "topic": "haszowanie",
     "question": "[Zad. 6 – haszowanie] Klucze 49, 28, 7, 37, 11, 41 wstawiono kolejno do tablicy m = 7, h(k) = k mod 7, próbkowanie liniowe. Ile łącznie slotów sprawdzono (licząc także slot, do którego klucz trafił)?",
     "image": "",
     "answers": [
@@ -3864,6 +4038,7 @@
     ]
   },
   {
+    "topic": "BST",
     "question": "[Zad. 7 – BST] Drzewo BST utworzono przez wstawienie do niego, kolejno, węzłów o wartościach: 18, 23, 31, 21, 5, 17, 4, 19, 7, 22. Jak wygląda to drzewo (zapis PREORDER)?",
     "image": "",
     "answers": [
@@ -3886,6 +4061,7 @@
     ]
   },
   {
+    "topic": "BST",
     "question": "[Zad. 7 – BST] Drzewo BST utworzono przez wstawienie, kolejno: 18, 23, 31, 21, 5, 17, 4, 19, 7, 22. Ile liści jest w drzewie, który węzeł jest następnikiem węzła 18 i czy drzewo wynikowe jest zrównoważone?",
     "image": "",
     "answers": [
@@ -3908,6 +4084,7 @@
     ]
   },
   {
+    "topic": "kopiec",
     "question": "[Zad. 8 – kopiec] Zestaw 3: dla poniższych stwierdzeń dotyczących kopca typu maksimum zaznacz te, które są PRAWDZIWE:",
     "image": "",
     "answers": [
@@ -3934,6 +4111,7 @@
     ]
   },
   {
+    "topic": "DFS",
     "question": "[Zad. 9 – DFS] Proszę wypisać węzły grafu skierowanego G, reprezentowanego listą sąsiedztwa: A -> E C; B -> E; C -> B; D -> E C; E -> F B C; F -> B D A, w kolejności, w jakiej zostaną odwiedzone w trakcie wykonania algorytmu DFS. Dla każdego węzła podaj węzeł, z którego został odwiedzony. Start: węzeł A.",
     "image": "",
     "answers": [
@@ -3956,6 +4134,7 @@
     ]
   },
   {
+    "topic": "Dijkstra",
     "question": "[Zad. dodatkowe – Dijkstra] Graf skierowany ważony: A→D (6), A→B (7), B→E (9), B→C (4), C→A (8), C→D (6), D→B (2), D→E (4), E→D (6), E→B (5). Algorytm Dijkstry ze źródła A. Najkrótsze odległości d[B], d[C], d[D], d[E] to:",
     "image": "",
     "answers": [
@@ -3978,6 +4157,7 @@
     ]
   },
   {
+    "topic": "stos",
     "question": "[Zad. 3 – stos] Zakładając, że dany jest stos o pojemności 5, proszę podać jego stan po wykonaniu sekwencji operacji: push(5), push(2), push(3), push(9), pop(), push(7), push(9), pop(), push(4), pop(), push(5), pop(). Wynik zaczynając od wartości na wierzchołku stosu.",
     "image": "",
     "answers": [
@@ -4000,6 +4180,7 @@
     ]
   },
   {
+    "topic": "sortowanie",
     "question": "[Zad. 5 – sortowanie] Do każdego z poniższych algorytmów (wersja standardowa) proszę podać jego złożoność czasową w średnim przypadku: sortowanie przez zliczanie, sortowanie przez wybieranie, sortowanie szybkie, sortowanie przez kopcowanie.",
     "image": "",
     "answers": [
@@ -4022,6 +4203,7 @@
     ]
   },
   {
+    "topic": "haszowanie",
     "question": "[Zad. 6 – haszowanie] Proszę wstawić kolejno klucze k: 7, 28, 46, 49, 24 do tablicy haszującej o rozmiarze m = 7, korzystając z funkcji haszującej dzielenia modularnego oraz z metody rozwiązywania kolizji przez próbkowanie liniowe. Podaj funkcję haszującą i końcową zawartość tablicy (indeksy 0…6, X – puste miejsce).",
     "image": "",
     "answers": [
@@ -4044,6 +4226,7 @@
     ]
   },
   {
+    "topic": "BST",
     "question": "[Zad. 7 – BST] Drzewo BST utworzono przez wstawienie do niego, kolejno, węzłów o wartościach: 20, 37, 28, 7, 5, 14, 26, 3, 19, 16. Jak wygląda to drzewo (zapis PREORDER)?",
     "image": "",
     "answers": [
@@ -4066,6 +4249,7 @@
     ]
   },
   {
+    "topic": "BST",
     "question": "[Zad. 7 – BST] Drzewo BST utworzono przez wstawienie, kolejno: 20, 37, 28, 7, 5, 14, 26, 3, 19, 16. Ile liści jest w drzewie, który węzeł jest następnikiem węzła 20 i czy drzewo wynikowe jest zrównoważone?",
     "image": "",
     "answers": [
@@ -4088,6 +4272,7 @@
     ]
   },
   {
+    "topic": "kopiec",
     "question": "[Zad. 8 – kopiec] Zestaw 9: dla poniższych stwierdzeń dotyczących kopca typu minimum zaznacz te, które są PRAWDZIWE:",
     "image": "",
     "answers": [
@@ -4114,6 +4299,7 @@
     ]
   },
   {
+    "topic": "BFS",
     "question": "[Zad. 9 – BFS] Proszę wypisać węzły grafu skierowanego G, reprezentowanego listą sąsiedztwa: A -> B F C; B -> G; C -> D G; D -> B E; E -> B A; F -> G C; G -> B, w kolejności, w jakiej zostaną odwiedzone w trakcie wykonania algorytmu BFS. Dla każdego węzła podaj węzeł, z którego został odwiedzony. Start: węzeł C.",
     "image": "",
     "answers": [
@@ -4136,6 +4322,7 @@
     ]
   },
   {
+    "topic": "wyszukiwanie wzorca",
     "question": "[Zad. dodatkowe – wyszukiwanie wzorca] Uproszczony Boyer–Moore: tablica bc[] (skrajnie prawe wystąpienie znaku we wzorcu, -1 gdy brak) dla wzorca \"algorytm\":",
     "image": "",
     "answers": [
@@ -4154,6 +4341,7 @@
     ]
   },
   {
+    "topic": "stos",
     "question": "[Zad. 3 – stos] Zakładając, że dany jest stos o pojemności 5, proszę podać jego stan po wykonaniu sekwencji operacji: push(4), push(6), pop(), push(3), pop(), push(6), pop(), pop(), push(9), push(3), push(8). Wynik zaczynając od wartości na wierzchołku stosu.",
     "image": "",
     "answers": [
@@ -4172,6 +4360,7 @@
     ]
   },
   {
+    "topic": "sortowanie",
     "question": "[Zad. 5 – sortowanie] Do każdego z poniższych algorytmów (wersja standardowa) proszę podać jego złożoność czasową w średnim przypadku: sortowanie przez wybieranie, sortowanie przez kopcowanie, sortowanie szybkie, sortowanie przez scalanie.",
     "image": "",
     "answers": [
@@ -4194,6 +4383,7 @@
     ]
   },
   {
+    "topic": "haszowanie",
     "question": "[Zad. 6 – haszowanie] Proszę wstawić kolejno klucze k: 5, 22, 57, 10, 36, 39 do tablicy haszującej o rozmiarze m = 7, korzystając z funkcji haszującej dzielenia modularnego oraz z metody rozwiązywania kolizji przez próbkowanie liniowe. Podaj funkcję haszującą i końcową zawartość tablicy (indeksy 0…6, X – puste miejsce).",
     "image": "",
     "answers": [
@@ -4216,6 +4406,7 @@
     ]
   },
   {
+    "topic": "BST",
     "question": "[Zad. 7 – BST] Drzewo BST utworzono przez wstawienie do niego, kolejno, węzłów o wartościach: 23, 18, 34, 32, 39, 31, 7, 8, 38, 20. Jak wygląda to drzewo (zapis PREORDER)?",
     "image": "",
     "answers": [
@@ -4238,6 +4429,7 @@
     ]
   },
   {
+    "topic": "BST",
     "question": "[Zad. 7 – BST] Drzewo BST utworzono przez wstawienie, kolejno: 23, 18, 34, 32, 39, 31, 7, 8, 38, 20. Ile liści jest w drzewie, który węzeł jest następnikiem węzła 23 i czy drzewo wynikowe jest zrównoważone?",
     "image": "",
     "answers": [
@@ -4260,6 +4452,7 @@
     ]
   },
   {
+    "topic": "kopiec",
     "question": "[Zad. 8 – kopiec] Zestaw 6: dla poniższych stwierdzeń dotyczących kopca typu minimum zaznacz te, które są PRAWDZIWE:",
     "image": "",
     "answers": [
@@ -4282,6 +4475,7 @@
     ]
   },
   {
+    "topic": "BFS",
     "question": "[Zad. 9 – BFS] Proszę wypisać węzły grafu skierowanego G, reprezentowanego listą sąsiedztwa: A -> C; B -> F C; C -> D; D -> F E; E -> F B; F -> E A, w kolejności, w jakiej zostaną odwiedzone w trakcie wykonania algorytmu BFS. Dla każdego węzła podaj węzeł, z którego został odwiedzony. Start: węzeł D.",
     "image": "",
     "answers": [
@@ -4304,6 +4498,7 @@
     ]
   },
   {
+    "topic": "kopiec",
     "question": "[Zad. dodatkowe – kopiec] Z kopca typu maksimum [39, 38, 22, 25, 18, 20, 17, 2] usunięto maksimum (DELETE-MAX). Wynik:",
     "image": "",
     "answers": [
@@ -4322,6 +4517,7 @@
     ]
   },
   {
+    "topic": "kolejka FIFO",
     "question": "[Zad. 3 – kolejka FIFO] Zakładając, że dana jest kolejka FIFO o pojemności 5, proszę podać jej stan po wykonaniu sekwencji operacji: enqueue(6), dequeue(), enqueue(5), enqueue(7), enqueue(7), dequeue(), enqueue(8), enqueue(1), dequeue(), dequeue(), enqueue(9), dequeue(), enqueue(1). Wynik zaczynając od wartości na początku kolejki.",
     "image": "",
     "answers": [
@@ -4344,6 +4540,7 @@
     ]
   },
   {
+    "topic": "sortowanie",
     "question": "[Zad. 5 – sortowanie] Do każdego z poniższych algorytmów (wersja standardowa) proszę podać jego złożoność czasową w najgorszym przypadku: sortowanie przez scalanie, sortowanie przez zliczanie, sortowanie przez zamianę (bąbelkowe, wersja klasyczna), sortowanie przez wybieranie.",
     "image": "",
     "answers": [
@@ -4366,6 +4563,7 @@
     ]
   },
   {
+    "topic": "haszowanie",
     "question": "[Zad. 6 – haszowanie] Proszę wstawić kolejno klucze k: 45, 46, 3, 28, 2, 21, 30, 12 do tablicy haszującej o rozmiarze m = 11, korzystając z funkcji haszującej dzielenia modularnego oraz z metody rozwiązywania kolizji przez próbkowanie liniowe. Podaj funkcję haszującą i końcową zawartość tablicy (indeksy 0…10, X – puste miejsce).",
     "image": "",
     "answers": [
@@ -4388,6 +4586,7 @@
     ]
   },
   {
+    "topic": "BST",
     "question": "[Zad. 7 – BST] Drzewo BST utworzono przez wstawienie do niego, kolejno, węzłów o wartościach: 20, 37, 8, 16, 11, 2, 24, 15, 7, 17. Jak wygląda to drzewo (zapis PREORDER)?",
     "image": "",
     "answers": [
@@ -4410,6 +4609,7 @@
     ]
   },
   {
+    "topic": "BST",
     "question": "[Zad. 7 – BST] Drzewo BST utworzono przez wstawienie, kolejno: 20, 37, 8, 16, 11, 2, 24, 15, 7, 17. Ile liści jest w drzewie, który węzeł jest następnikiem węzła 20 i czy drzewo wynikowe jest zrównoważone?",
     "image": "",
     "answers": [
@@ -4432,6 +4632,7 @@
     ]
   },
   {
+    "topic": "kopiec",
     "question": "[Zad. 8 – kopiec] Zestaw 11: dla poniższych stwierdzeń dotyczących kopca typu maksimum zaznacz te, które są PRAWDZIWE:",
     "image": "",
     "answers": [
@@ -4450,6 +4651,7 @@
     ]
   },
   {
+    "topic": "BFS",
     "question": "[Zad. 9 – BFS] Proszę wypisać węzły grafu skierowanego G, reprezentowanego listą sąsiedztwa: A -> D F; B -> D; C -> F; D -> F; E -> B; F -> C E, w kolejności, w jakiej zostaną odwiedzone w trakcie wykonania algorytmu BFS. Dla każdego węzła podaj węzeł, z którego został odwiedzony. Start: węzeł A.",
     "image": "",
     "answers": [
@@ -4472,6 +4674,7 @@
     ]
   },
   {
+    "topic": "AVL",
     "question": "[Zad. dodatkowe – AVL] Do pustego drzewa AVL wstawiono kolejno: 10, 20, 30, 40, 50. Jakie rotacje wykonano i jak wygląda drzewo (PREORDER)?",
     "image": "",
     "answers": [
@@ -4494,6 +4697,7 @@
     ]
   },
   {
+    "topic": "kolejka tablicowa",
     "question": "[Zad. 3 – kolejka tablicowa] Kolejka FIFO w tablicy cyklicznej o pojemności 5 (indeksy 0–4), początkowo head = 0, tail = -1, size = 0, addone(i) = (i+1) % 5. Po operacjach enqueue(5), dequeue(), enqueue(5), dequeue(), enqueue(6), dequeue(), enqueue(6), enqueue(3), enqueue(1) wartości head, tail i size wynoszą:",
     "image": "",
     "answers": [
@@ -4516,6 +4720,7 @@
     ]
   },
   {
+    "topic": "sortowanie",
     "question": "[Zad. 5 – sortowanie] Które algorytmy mają taką samą złożoność w najlepszym i najgorszym przypadku?",
     "image": "",
     "answers": [
@@ -4546,6 +4751,7 @@
     ]
   },
   {
+    "topic": "haszowanie",
     "question": "[Zad. 6 – haszowanie] Proszę wstawić kolejno klucze k: 51, 16, 53, 29, 17, 20, 33, 8 do tablicy haszującej o rozmiarze m = 13, korzystając z funkcji haszującej dzielenia modularnego oraz z metody rozwiązywania kolizji przez próbkowanie liniowe. Podaj funkcję haszującą i końcową zawartość tablicy (indeksy 0…12, X – puste miejsce).",
     "image": "",
     "answers": [
@@ -4568,6 +4774,7 @@
     ]
   },
   {
+    "topic": "BST",
     "question": "[Zad. 7 – BST] Drzewo BST utworzono przez wstawienie do niego, kolejno, węzłów o wartościach: 22, 27, 21, 20, 34, 11, 14, 40, 37, 31. Jak wygląda to drzewo (zapis PREORDER)?",
     "image": "",
     "answers": [
@@ -4590,6 +4797,7 @@
     ]
   },
   {
+    "topic": "BST",
     "question": "[Zad. 7 – BST] Drzewo BST utworzono przez wstawienie, kolejno: 22, 27, 21, 20, 34, 11, 14, 40, 37, 31. Ile liści jest w drzewie, który węzeł jest następnikiem węzła 22 i czy drzewo wynikowe jest zrównoważone?",
     "image": "",
     "answers": [
@@ -4612,6 +4820,7 @@
     ]
   },
   {
+    "topic": "kopiec",
     "question": "[Zad. 8 – kopiec] Zestaw 7: dla poniższych stwierdzeń dotyczących kopca typu minimum zaznacz te, które są PRAWDZIWE:",
     "image": "",
     "answers": [
@@ -4638,6 +4847,7 @@
     ]
   },
   {
+    "topic": "BFS",
     "question": "[Zad. 9 – BFS] Proszę wypisać węzły grafu skierowanego G, reprezentowanego listą sąsiedztwa: A -> C B D; B -> D F A; C -> F B; D -> E; E -> A B; F -> C, w kolejności, w jakiej zostaną odwiedzone w trakcie wykonania algorytmu BFS. Dla każdego węzła podaj węzeł, z którego został odwiedzony. Start: węzeł A.",
     "image": "",
     "answers": [
@@ -4660,6 +4870,7 @@
     ]
   },
   {
+    "topic": "kopiec",
     "question": "[Zad. dodatkowe – kopiec] Z kopca typu maksimum [28, 19, 26, 11, 9, 16, 18, 8] usunięto maksimum (DELETE-MAX). Wynik:",
     "image": "",
     "answers": [
@@ -4682,6 +4893,7 @@
     ]
   },
   {
+    "topic": "stos",
     "question": "[Zad. 3 – stos] Zakładając, że dany jest stos o pojemności 5, proszę podać jego stan po wykonaniu sekwencji operacji: push(3), pop(), push(9), pop(), push(6), push(8), push(9), push(5), push(8), pop(), pop(), pop(), push(2), push(4), push(6). Wynik zaczynając od wartości na wierzchołku stosu.",
     "image": "",
     "answers": [
@@ -4704,6 +4916,7 @@
     ]
   },
   {
+    "topic": "sortowanie",
     "question": "[Zad. 5 – sortowanie] Dla danych JUŻ POSORTOWANYCH rosnąco: które algorytmy (wersja standardowa) osiągną swój przypadek najlepszy, a które najgorszy?",
     "image": "",
     "answers": [
@@ -4726,6 +4939,7 @@
     ]
   },
   {
+    "topic": "haszowanie",
     "question": "[Zad. 6 – haszowanie] Proszę wstawić kolejno klucze k: 20, 54, 55, 18, 33, 45, 14, 22 do tablicy haszującej o rozmiarze m = 11, korzystając z funkcji haszującej dzielenia modularnego oraz z metody rozwiązywania kolizji przez próbkowanie liniowe. Podaj funkcję haszującą i końcową zawartość tablicy (indeksy 0…10, X – puste miejsce).",
     "image": "",
     "answers": [
@@ -4748,6 +4962,7 @@
     ]
   },
   {
+    "topic": "BST",
     "question": "[Zad. 7 – BST] Drzewo BST utworzono przez wstawienie do niego, kolejno, węzłów o wartościach: 23, 30, 4, 18, 22, 10, 15, 28, 5, 32. Jak wygląda to drzewo (zapis PREORDER)?",
     "image": "",
     "answers": [
@@ -4770,6 +4985,7 @@
     ]
   },
   {
+    "topic": "BST",
     "question": "[Zad. 7 – BST] Drzewo BST utworzono przez wstawienie, kolejno: 23, 30, 4, 18, 22, 10, 15, 28, 5, 32. Ile liści jest w drzewie, który węzeł jest następnikiem węzła 23 i czy drzewo wynikowe jest zrównoważone?",
     "image": "",
     "answers": [
@@ -4792,6 +5008,7 @@
     ]
   },
   {
+    "topic": "kopiec",
     "question": "[Zad. 8 – kopiec] Zestaw 9: dla poniższych stwierdzeń dotyczących kopca typu maksimum zaznacz te, które są PRAWDZIWE:",
     "image": "",
     "answers": [
@@ -4814,6 +5031,7 @@
     ]
   },
   {
+    "topic": "BFS",
     "question": "[Zad. 9 – BFS] Proszę wypisać węzły grafu skierowanego G, reprezentowanego listą sąsiedztwa: A -> C; B -> F G C; C -> D; D -> F E; E -> C; F -> A B; G -> F C, w kolejności, w jakiej zostaną odwiedzone w trakcie wykonania algorytmu BFS. Dla każdego węzła podaj węzeł, z którego został odwiedzony. Start: węzeł A.",
     "image": "",
     "answers": [
@@ -4836,6 +5054,7 @@
     ]
   },
   {
+    "topic": "wyszukiwanie binarne",
     "question": "[Zad. dodatkowe – wyszukiwanie binarne] Wyszukiwanie binarne x = 29 w tablicy [3, 5, 12, 29, 33, 37, 39, 53, 57, 58] (indeksy 0–9, mid = (left+right)/2). Kolejno sprawdzane indeksy mid i wynik:",
     "image": "",
     "answers": [
@@ -4858,6 +5077,7 @@
     ]
   },
   {
+    "topic": "stos",
     "question": "[Zad. 3 – stos] Zakładając, że dany jest stos o pojemności 5, proszę podać jego stan po wykonaniu sekwencji operacji: push(3), push(2), push(6), push(4), pop(), push(9), push(4), pop(), push(7), pop(), push(7), pop(), push(9). Wynik zaczynając od wartości na wierzchołku stosu.",
     "image": "",
     "answers": [
@@ -4880,6 +5100,7 @@
     ]
   },
   {
+    "topic": "sortowanie",
     "question": "[Zad. 5 – sortowanie] Do każdego z poniższych algorytmów (wersja standardowa) proszę podać jego złożoność czasową w średnim przypadku: sortowanie przez scalanie, sortowanie przez zamianę (bąbelkowe, wersja klasyczna), sortowanie przez wstawianie, sortowanie przez zliczanie.",
     "image": "",
     "answers": [
@@ -4902,6 +5123,7 @@
     ]
   },
   {
+    "topic": "haszowanie",
     "question": "[Zad. 6 – haszowanie] Proszę wstawić kolejno klucze k: 42, 47, 28, 39, 26, 48 do tablicy haszującej o rozmiarze m = 7, korzystając z funkcji haszującej dzielenia modularnego oraz z metody rozwiązywania kolizji przez próbkowanie liniowe. Podaj funkcję haszującą i końcową zawartość tablicy (indeksy 0…6, X – puste miejsce).",
     "image": "",
     "answers": [
@@ -4924,6 +5146,7 @@
     ]
   },
   {
+    "topic": "BST",
     "question": "[Zad. 7 – BST] Drzewo BST utworzono przez wstawienie do niego, kolejno, węzłów o wartościach: 16, 9, 20, 25, 29, 12, 24, 15, 10, 3. Jak wygląda to drzewo (zapis PREORDER)?",
     "image": "",
     "answers": [
@@ -4946,6 +5169,7 @@
     ]
   },
   {
+    "topic": "BST",
     "question": "[Zad. 7 – BST] Drzewo BST utworzono przez wstawienie, kolejno: 16, 9, 20, 25, 29, 12, 24, 15, 10, 3. Ile liści jest w drzewie, który węzeł jest poprzednikiem węzła 16 i czy drzewo wynikowe jest zrównoważone?",
     "image": "",
     "answers": [
@@ -4968,6 +5192,7 @@
     ]
   },
   {
+    "topic": "kopiec",
     "question": "[Zad. 8 – kopiec] Zestaw 4: dla poniższych stwierdzeń dotyczących kopca typu minimum zaznacz te, które są PRAWDZIWE:",
     "image": "",
     "answers": [
@@ -4986,6 +5211,7 @@
     ]
   },
   {
+    "topic": "BFS",
     "question": "[Zad. 9 – BFS] Proszę wypisać węzły grafu skierowanego G, reprezentowanego listą sąsiedztwa: A -> E F C; B -> E; C -> D; D -> A C; E -> A C; F -> B A, w kolejności, w jakiej zostaną odwiedzone w trakcie wykonania algorytmu BFS. Dla każdego węzła podaj węzeł, z którego został odwiedzony. Start: węzeł E.",
     "image": "",
     "answers": [
@@ -5008,6 +5234,7 @@
     ]
   },
   {
+    "topic": "wyszukiwanie binarne",
     "question": "[Zad. dodatkowe – wyszukiwanie binarne] Wyszukiwanie binarne x = 36 w tablicy [2, 5, 20, 22, 32, 36, 37, 44, 50, 52] (indeksy 0–9, mid = (left+right)/2). Kolejno sprawdzane indeksy mid i wynik:",
     "image": "",
     "answers": [
@@ -5030,6 +5257,7 @@
     ]
   },
   {
+    "topic": "kolejka FIFO",
     "question": "[Zad. 3 – kolejka FIFO] Zakładając, że dana jest kolejka FIFO o pojemności 5, proszę podać jej stan po wykonaniu sekwencji operacji: enqueue(2), enqueue(8), dequeue(), enqueue(3), enqueue(1), enqueue(9), dequeue(), dequeue(), dequeue(), enqueue(4), enqueue(5), enqueue(5), dequeue(). Wynik zaczynając od wartości na początku kolejki.",
     "image": "",
     "answers": [
@@ -5052,6 +5280,7 @@
     ]
   },
   {
+    "topic": "sortowanie",
     "question": "[Zad. 5 – sortowanie] Do każdego z poniższych algorytmów (wersja standardowa) proszę podać jego złożoność czasową w najgorszym przypadku: sortowanie przez scalanie, sortowanie przez wybieranie, sortowanie przez kopcowanie, sortowanie przez zliczanie.",
     "image": "",
     "answers": [
@@ -5074,6 +5303,7 @@
     ]
   },
   {
+    "topic": "haszowanie",
     "question": "[Zad. 6 – haszowanie] Proszę wstawić kolejno klucze k: 59, 50, 1, 22, 58, 20, 37, 11 do tablicy haszującej o rozmiarze m = 11, korzystając z funkcji haszującej dzielenia modularnego oraz z metody rozwiązywania kolizji przez próbkowanie liniowe. Podaj funkcję haszującą i końcową zawartość tablicy (indeksy 0…10, X – puste miejsce).",
     "image": "",
     "answers": [
@@ -5096,6 +5326,7 @@
     ]
   },
   {
+    "topic": "BST",
     "question": "[Zad. 7 – BST] Drzewo BST utworzono przez wstawienie do niego, kolejno, węzłów o wartościach: 18, 34, 12, 1, 37, 22, 10, 9, 17, 11. Jak wygląda to drzewo (zapis PREORDER)?",
     "image": "",
     "answers": [
@@ -5118,6 +5349,7 @@
     ]
   },
   {
+    "topic": "BST",
     "question": "[Zad. 7 – BST] Drzewo BST utworzono przez wstawienie, kolejno: 18, 34, 12, 1, 37, 22, 10, 9, 17, 11. Ile liści jest w drzewie, który węzeł jest następnikiem węzła 18 i czy drzewo wynikowe jest zrównoważone?",
     "image": "",
     "answers": [
@@ -5140,6 +5372,7 @@
     ]
   },
   {
+    "topic": "kopiec",
     "question": "[Zad. 8 – kopiec] Zestaw 3: dla poniższych stwierdzeń dotyczących kopca typu minimum zaznacz te, które są PRAWDZIWE:",
     "image": "",
     "answers": [
@@ -5162,6 +5395,7 @@
     ]
   },
   {
+    "topic": "BFS",
     "question": "[Zad. 9 – BFS] Proszę wypisać węzły grafu skierowanego G, reprezentowanego listą sąsiedztwa: A -> D; B -> F E; C -> E; D -> C F; E -> C A F; F -> A, w kolejności, w jakiej zostaną odwiedzone w trakcie wykonania algorytmu BFS. Dla każdego węzła podaj węzeł, z którego został odwiedzony. Start: węzeł B.",
     "image": "",
     "answers": [
@@ -5184,6 +5418,7 @@
     ]
   },
   {
+    "topic": "kopiec",
     "question": "[Zad. dodatkowe – kopiec] Tablicę [38, 3, 11, 31, 37, 13, 5, 35] zamieniono w kopiec typu maksimum operacją BUILD (top-down dla i = n/2 … 0). Wynik:",
     "image": "",
     "answers": [
@@ -5206,6 +5441,7 @@
     ]
   },
   {
+    "topic": "stos",
     "question": "[Zad. 3 – stos] Zakładając, że dany jest stos o pojemności 5, proszę podać jego stan po wykonaniu sekwencji operacji: push(2), push(8), pop(), pop(), push(3), pop(), push(9), push(8), pop(), pop(), push(5), push(1), push(6). Wynik zaczynając od wartości na wierzchołku stosu.",
     "image": "",
     "answers": [
@@ -5224,6 +5460,7 @@
     ]
   },
   {
+    "topic": "sortowanie",
     "question": "[Zad. 5 – sortowanie] Do każdego z poniższych algorytmów (wersja standardowa) proszę podać jego złożoność czasową w średnim przypadku: sortowanie przez zliczanie, sortowanie przez zamianę (bąbelkowe, wersja klasyczna), sortowanie przez wstawianie, sortowanie przez wybieranie.",
     "image": "",
     "answers": [
@@ -5246,6 +5483,7 @@
     ]
   },
   {
+    "topic": "haszowanie",
     "question": "[Zad. 6 – haszowanie] Proszę wstawić kolejno klucze k: 26, 49, 17, 32, 2, 36, 46, 15 do tablicy haszującej o rozmiarze m = 13, korzystając z funkcji haszującej dzielenia modularnego oraz z metody rozwiązywania kolizji przez próbkowanie liniowe. Podaj funkcję haszującą i końcową zawartość tablicy (indeksy 0…12, X – puste miejsce).",
     "image": "",
     "answers": [
@@ -5268,6 +5506,7 @@
     ]
   },
   {
+    "topic": "BST",
     "question": "[Zad. 7 – BST] Drzewo BST utworzono przez wstawienie do niego, kolejno, węzłów o wartościach: 15, 11, 4, 38, 37, 20, 12, 2, 10, 39. Jak wygląda to drzewo (zapis PREORDER)?",
     "image": "",
     "answers": [
@@ -5290,6 +5529,7 @@
     ]
   },
   {
+    "topic": "BST",
     "question": "[Zad. 7 – BST] Drzewo BST utworzono przez wstawienie, kolejno: 15, 11, 4, 38, 37, 20, 12, 2, 10, 39. Ile liści jest w drzewie, który węzeł jest poprzednikiem węzła 15 i czy drzewo wynikowe jest zrównoważone?",
     "image": "",
     "answers": [
@@ -5312,6 +5552,7 @@
     ]
   },
   {
+    "topic": "kopiec",
     "question": "[Zad. 8 – kopiec] Zestaw 8: dla poniższych stwierdzeń dotyczących kopca typu maksimum zaznacz te, które są PRAWDZIWE:",
     "image": "",
     "answers": [
@@ -5334,6 +5575,7 @@
     ]
   },
   {
+    "topic": "BFS",
     "question": "[Zad. 9 – BFS] Proszę wypisać węzły grafu skierowanego G, reprezentowanego listą sąsiedztwa: A -> E C; B -> E C; C -> F A B; D -> A E; E -> C; F -> E B, w kolejności, w jakiej zostaną odwiedzone w trakcie wykonania algorytmu BFS. Dla każdego węzła podaj węzeł, z którego został odwiedzony. Start: węzeł D.",
     "image": "",
     "answers": [
@@ -5356,6 +5598,7 @@
     ]
   },
   {
+    "topic": "DFS",
     "question": "[Zad. 9 – DFS] Proszę wypisać węzły grafu skierowanego G, reprezentowanego listą sąsiedztwa: A -> E D; B -> E; C -> D B; D -> A E; E -> F B; F -> C A D, w kolejności, w jakiej zostaną odwiedzone w trakcie wykonania algorytmu DFS. Dla każdego węzła podaj węzeł, z którego został odwiedzony. Start: węzeł B.",
     "image": "",
     "answers": [
@@ -5378,6 +5621,7 @@
     ]
   },
   {
+    "topic": "stos",
     "question": "[Zad. 3 – stos] Zakładając, że dany jest stos o pojemności 5, proszę podać jego stan po wykonaniu sekwencji operacji: push(9), push(4), push(8), pop(), push(6), pop(), push(1), pop(), pop(), push(7), pop(), push(7), pop(), push(3). Wynik zaczynając od wartości na wierzchołku stosu.",
     "image": "",
     "answers": [
@@ -5400,6 +5644,7 @@
     ]
   },
   {
+    "topic": "sortowanie",
     "question": "[Zad. 5 – sortowanie] Do każdego z poniższych algorytmów (wersja standardowa) proszę podać jego złożoność czasową w najlepszym przypadku: sortowanie przez zamianę (bąbelkowe, wersja klasyczna), sortowanie przez scalanie, sortowanie przez zliczanie, sortowanie przez kopcowanie.",
     "image": "",
     "answers": [
@@ -5422,6 +5667,7 @@
     ]
   },
   {
+    "topic": "haszowanie",
     "question": "[Zad. 6 – haszowanie] Proszę wstawić kolejno klucze k: 33, 45, 36, 17, 1, 7, 46, 22 do tablicy haszującej o rozmiarze m = 11, korzystając z funkcji haszującej dzielenia modularnego oraz z metody rozwiązywania kolizji przez próbkowanie liniowe. Podaj funkcję haszującą i końcową zawartość tablicy (indeksy 0…10, X – puste miejsce).",
     "image": "",
     "answers": [
@@ -5444,6 +5690,7 @@
     ]
   },
   {
+    "topic": "sortowanie",
     "question": "[Zad. dodatkowe – sortowanie] Sortowanie szybkie: wykonano podział (split z wykładu) tablicy [28, 26, 17, 1, 15, 8, 22] z piwotem = skrajnie prawy element (22). Jaki jest wynik podziału i pivotindex?",
     "image": "",
     "answers": [
@@ -5466,6 +5713,7 @@
     ]
   },
   {
+    "topic": "kolejka tablicowa",
     "question": "[Zad. 3 – kolejka tablicowa] Kolejka FIFO w tablicy cyklicznej o pojemności 5 (indeksy 0–4), początkowo head = 0, tail = -1, size = 0, addone(i) = (i+1) % 5. Po operacjach enqueue(1), dequeue(), enqueue(4), enqueue(6), enqueue(5), enqueue(9), enqueue(9), dequeue(), enqueue(7), dequeue(), enqueue(3) wartości head, tail i size wynoszą:",
     "image": "",
     "answers": [
@@ -5488,6 +5736,7 @@
     ]
   },
   {
+    "topic": "sortowanie",
     "question": "[Zad. 5 – sortowanie] Do każdego z poniższych algorytmów (wersja standardowa) proszę podać jego złożoność czasową w najgorszym przypadku: sortowanie przez kopcowanie, sortowanie przez wybieranie, sortowanie szybkie, sortowanie przez scalanie.",
     "image": "",
     "answers": [
@@ -5510,6 +5759,7 @@
     ]
   },
   {
+    "topic": "haszowanie",
     "question": "[Zad. 6 – haszowanie] Proszę wstawić kolejno klucze k: 52, 22, 59, 55, 18, 26, 40, 10 do tablicy haszującej o rozmiarze m = 11, korzystając z funkcji haszującej dzielenia modularnego oraz z metody rozwiązywania kolizji przez próbkowanie liniowe. Podaj funkcję haszującą i końcową zawartość tablicy (indeksy 0…10, X – puste miejsce).",
     "image": "",
     "answers": [
@@ -5532,6 +5782,7 @@
     ]
   },
   {
+    "topic": "kopiec",
     "question": "[Zad. dodatkowe – kopiec] Do kopca typu maksimum [38, 37, 13, 35, 3, 11, 5, 31] wstawiono (INSERT) wartość 40. Wynik:",
     "image": "",
     "answers": [
@@ -5554,6 +5805,7 @@
     ]
   },
   {
+    "topic": "stos",
     "question": "[Zad. 3 – stos] Zakładając, że dany jest stos o pojemności 5, proszę podać jego stan po wykonaniu sekwencji operacji: push(1), push(8), push(4), push(8), push(3), pop(), push(9), pop(), push(1), pop(), push(6), pop(), pop(). Wynik zaczynając od wartości na wierzchołku stosu.",
     "image": "",
     "answers": [
@@ -5576,6 +5828,7 @@
     ]
   },
   {
+    "topic": "haszowanie",
     "question": "[Zad. 6 – haszowanie] Proszę wstawić kolejno klucze k: 21, 32, 41, 55, 57, 22, 18, 33, 44 do tablicy haszującej o rozmiarze m = 13, korzystając z funkcji haszującej dzielenia modularnego oraz z metody rozwiązywania kolizji przez próbkowanie liniowe. Podaj funkcję haszującą i końcową zawartość tablicy (indeksy 0…12, X – puste miejsce).",
     "image": "",
     "answers": [
@@ -5598,6 +5851,7 @@
     ]
   },
   {
+    "topic": "sortowanie",
     "question": "[Zad. dodatkowe – sortowanie] Tablica [22, 14, 12, 1, 8, 11, 24] jest sortowana rosnąco przez WYBIERANIE. Jak wygląda po 2 iteracji(ach) pętli zewnętrznej?",
     "image": "",
     "answers": [
@@ -5620,6 +5874,7 @@
     ]
   },
   {
+    "topic": "kolejka FIFO",
     "question": "[Zad. 3 – kolejka FIFO] Zakładając, że dana jest kolejka FIFO o pojemności 5, proszę podać jej stan po wykonaniu sekwencji operacji: enqueue(7), enqueue(7), dequeue(), enqueue(8), enqueue(5), enqueue(7), enqueue(4), dequeue(), enqueue(1), dequeue(), dequeue(). Wynik zaczynając od wartości na początku kolejki.",
     "image": "",
     "answers": [
@@ -5642,6 +5897,7 @@
     ]
   },
   {
+    "topic": "haszowanie",
     "question": "[Zad. 6 – haszowanie] Proszę wstawić kolejno klucze k: 22, 9, 47, 29, 59, 4, 2, 3 do tablicy haszującej o rozmiarze m = 11, korzystając z funkcji haszującej dzielenia modularnego oraz z metody rozwiązywania kolizji przez próbkowanie liniowe. Podaj funkcję haszującą i końcową zawartość tablicy (indeksy 0…10, X – puste miejsce).",
     "image": "",
     "answers": [
@@ -5664,6 +5920,7 @@
     ]
   },
   {
+    "topic": "kopiec",
     "question": "[Zad. dodatkowe – kopiec] Do kopca typu maksimum [39, 37, 35, 30, 13, 34, 15, 22] wstawiono (INSERT) wartość 48. Wynik:",
     "image": "",
     "answers": [
@@ -5686,6 +5943,7 @@
     ]
   },
   {
+    "topic": "kolejka FIFO",
     "question": "[Zad. 3 – kolejka FIFO] Zakładając, że dana jest kolejka FIFO o pojemności 5, proszę podać jej stan po wykonaniu sekwencji operacji: enqueue(7), dequeue(), enqueue(3), dequeue(), enqueue(5), dequeue(), enqueue(5), enqueue(8), dequeue(), dequeue(), enqueue(1), enqueue(8), enqueue(7), enqueue(5), enqueue(1). Wynik zaczynając od wartości na początku kolejki.",
     "image": "",
     "answers": [
@@ -5704,6 +5962,7 @@
     ]
   },
   {
+    "topic": "haszowanie",
     "question": "[Zad. 6 – haszowanie] Klucze 49, 28, 7, 37, 11, 41 wstawiono kolejno do tablicy m = 7, h(k) = k mod 7, metodą łańcuchową (nowy element na początek listy). Jaka jest zawartość niepustych slotów?",
     "image": "",
     "answers": [
@@ -5722,6 +5981,7 @@
     ]
   },
   {
+    "topic": "wyszukiwanie wzorca",
     "question": "[Zad. dodatkowe – wyszukiwanie wzorca] Algorytm naiwny: tekst o długości n = 100, wzorzec o długości m = 10. Ile przesunięć s zostanie sprawdzonych i jaka jest złożoność pesymistyczna?",
     "image": "",
     "answers": [
@@ -5744,6 +6004,7 @@
     ]
   },
   {
+    "topic": "kolejka FIFO",
     "question": "[Zad. 3 – kolejka FIFO] Zakładając, że dana jest kolejka FIFO o pojemności 5, proszę podać jej stan po wykonaniu sekwencji operacji: enqueue(6), dequeue(), enqueue(3), enqueue(3), dequeue(), enqueue(3), dequeue(), enqueue(2), enqueue(6), enqueue(7), enqueue(5), dequeue(), enqueue(6), dequeue(). Wynik zaczynając od wartości na początku kolejki.",
     "image": "",
     "answers": [
@@ -5766,6 +6027,7 @@
     ]
   },
   {
+    "topic": "haszowanie",
     "question": "[Zad. 6 – haszowanie] Proszę wstawić kolejno klucze k: 44, 19, 35, 8, 9, 49 do tablicy haszującej o rozmiarze m = 7, korzystając z funkcji haszującej dzielenia modularnego oraz z metody rozwiązywania kolizji przez próbkowanie liniowe. Podaj funkcję haszującą i końcową zawartość tablicy (indeksy 0…6, X – puste miejsce).",
     "image": "",
     "answers": [
@@ -5788,6 +6050,7 @@
     ]
   },
   {
+    "topic": "DFS",
     "question": "[Zad. 9 – DFS] Proszę wypisać węzły grafu skierowanego G, reprezentowanego listą sąsiedztwa: A -> E G; B -> A C; C -> E B; D -> F C; E -> F C; F -> G; G -> F D, w kolejności, w jakiej zostaną odwiedzone w trakcie wykonania algorytmu DFS. Dla każdego węzła podaj węzeł, z którego został odwiedzony. Start: węzeł D.",
     "image": "",
     "answers": [
@@ -5810,6 +6073,7 @@
     ]
   },
   {
+    "topic": "kolejka FIFO",
     "question": "[Zad. 3 – kolejka FIFO] Zakładając, że dana jest kolejka FIFO o pojemności 5, proszę podać jej stan po wykonaniu sekwencji operacji: enqueue(4), enqueue(7), enqueue(7), dequeue(), dequeue(), dequeue(), enqueue(5), enqueue(7), dequeue(), enqueue(2), dequeue(), enqueue(3), enqueue(8), enqueue(2). Wynik zaczynając od wartości na początku kolejki.",
     "image": "",
     "answers": [
@@ -5832,6 +6096,7 @@
     ]
   },
   {
+    "topic": "wyszukiwanie binarne",
     "question": "[Zad. dodatkowe – wyszukiwanie binarne] Wyszukiwanie binarne x = 37 w tablicy [9, 12, 15, 16, 29, 34, 35, 37, 49, 52] (indeksy 0–9, mid = (left+right)/2). Kolejno sprawdzane indeksy mid i wynik:",
     "image": "",
     "answers": [
@@ -5854,6 +6119,7 @@
     ]
   },
   {
+    "topic": "kolejka FIFO",
     "question": "[Zad. 3 – kolejka FIFO] Zakładając, że dana jest kolejka FIFO o pojemności 5, proszę podać jej stan po wykonaniu sekwencji operacji: enqueue(1), enqueue(7), enqueue(2), enqueue(6), dequeue(), dequeue(), enqueue(7), enqueue(1), enqueue(1), dequeue(), enqueue(8), dequeue(), enqueue(8), dequeue(), enqueue(7). Wynik zaczynając od wartości na początku kolejki.",
     "image": "",
     "answers": [
@@ -5876,6 +6142,7 @@
     ]
   },
   {
+    "topic": "sortowanie",
     "question": "[Zad. dodatkowe – sortowanie] Tablica [7, 18, 27, 15, 12, 13, 8] jest sortowana rosnąco przez WYBIERANIE. Jak wygląda po 3 iteracji(ach) pętli zewnętrznej?",
     "image": "",
     "answers": [
@@ -5898,6 +6165,7 @@
     ]
   },
   {
+    "topic": "kolejka FIFO",
     "question": "[Zad. 3 – kolejka FIFO] Zakładając, że dana jest kolejka FIFO o pojemności 5, proszę podać jej stan po wykonaniu sekwencji operacji: enqueue(5), enqueue(8), enqueue(9), enqueue(8), enqueue(2), dequeue(), enqueue(6), dequeue(), enqueue(5), dequeue(), enqueue(6), dequeue(). Wynik zaczynając od wartości na początku kolejki.",
     "image": "",
     "answers": [
@@ -5920,6 +6188,7 @@
     ]
   },
   {
+    "topic": "AVL",
     "question": "[Zad. dodatkowe – AVL] Do pustego drzewa AVL wstawiono kolejno: 20, 10, 15. Jakie rotacje wykonano i jak wygląda drzewo (PREORDER)?",
     "image": "",
     "answers": [
@@ -5942,6 +6211,7 @@
     ]
   },
   {
+    "topic": "stos",
     "question": "[Zad. 3 – stos] Zakładając, że dany jest stos o pojemności 5, proszę podać jego stan po wykonaniu sekwencji operacji: push(2), push(6), push(3), push(1), push(4), pop(), pop(), pop(), push(3), push(5), push(5). Wynik zaczynając od wartości na wierzchołku stosu.",
     "image": "",
     "answers": [
@@ -5964,6 +6234,7 @@
     ]
   },
   {
+    "topic": "wyszukiwanie binarne",
     "question": "[Zad. dodatkowe – wyszukiwanie binarne] Wyszukiwanie binarne x = 53 w tablicy [8, 11, 17, 22, 24, 29, 31, 37, 53, 57] (indeksy 0–9, mid = (left+right)/2). Kolejno sprawdzane indeksy mid i wynik:",
     "image": "",
     "answers": [
@@ -5986,6 +6257,7 @@
     ]
   },
   {
+    "topic": "stos",
     "question": "[Zad. 3 – stos] Zakładając, że dany jest stos o pojemności 5, proszę podać jego stan po wykonaniu sekwencji operacji: push(6), push(8), pop(), push(8), pop(), push(5), pop(), push(3), pop(), push(4), push(2), push(1), push(1). Wynik zaczynając od wartości na wierzchołku stosu.",
     "image": "",
     "answers": [
@@ -6008,6 +6280,7 @@
     ]
   },
   {
+    "topic": "wyszukiwanie wzorca",
     "question": "[Zad. dodatkowe – wyszukiwanie wzorca] Algorytm naiwny: tekst o długości n = 20, wzorzec o długości m = 4. Ile przesunięć s zostanie sprawdzonych i jaka jest złożoność pesymistyczna?",
     "image": "",
     "answers": [
@@ -6030,6 +6303,7 @@
     ]
   },
   {
+    "topic": "kolejka tablicowa",
     "question": "[Zad. 3 – kolejka tablicowa] Kolejka FIFO w tablicy cyklicznej o pojemności 5 (indeksy 0–4), początkowo head = 0, tail = -1, size = 0, addone(i) = (i+1) % 5. Po operacjach enqueue(9), enqueue(8), dequeue(), enqueue(9), enqueue(3), enqueue(9), dequeue(), enqueue(3), enqueue(7), dequeue(), enqueue(6), dequeue() wartości head, tail i size wynoszą:",
     "image": "",
     "answers": [
@@ -6052,6 +6326,7 @@
     ]
   },
   {
+    "topic": "kopiec",
     "question": "[Zad. dodatkowe – kopiec] Tablicę [39, 25, 20, 38, 18, 22, 17, 2] zamieniono w kopiec typu maksimum operacją BUILD (top-down dla i = n/2 … 0). Wynik:",
     "image": "",
     "answers": [
@@ -6070,6 +6345,7 @@
     ]
   },
   {
+    "topic": "stos",
     "question": "[Zad. 3 – stos] Zakładając, że dany jest stos o pojemności 5, proszę podać jego stan po wykonaniu sekwencji operacji: push(2), push(6), push(7), pop(), push(3), push(9), push(3), pop(), pop(), push(2), pop(), push(3). Wynik zaczynając od wartości na wierzchołku stosu.",
     "image": "",
     "answers": [
@@ -6092,6 +6368,7 @@
     ]
   },
   {
+    "topic": "sortowanie",
     "question": "[Zad. dodatkowe – sortowanie] Tablica [16, 10, 22, 13, 15, 6, 23] jest sortowana rosnąco przez WSTAWIANIE. Jak wygląda po 2 iteracji(ach) pętli zewnętrznej (i = 1…2)?",
     "image": "",
     "answers": [
@@ -6114,6 +6391,7 @@
     ]
   },
   {
+    "topic": "kolejka FIFO",
     "question": "[Zad. 3 – kolejka FIFO] Zakładając, że dana jest kolejka FIFO o pojemności 5, proszę podać jej stan po wykonaniu sekwencji operacji: enqueue(5), dequeue(), enqueue(6), dequeue(), enqueue(5), dequeue(), enqueue(1), enqueue(4), enqueue(7), dequeue(), enqueue(7), enqueue(2), enqueue(7), dequeue(). Wynik zaczynając od wartości na początku kolejki.",
     "image": "",
     "answers": [
@@ -6136,6 +6414,7 @@
     ]
   },
   {
+    "topic": "sortowanie",
     "question": "[Zad. dodatkowe – sortowanie] Tablica [6, 8, 17, 13, 26, 3, 16] jest sortowana rosnąco przez WSTAWIANIE. Jak wygląda po 1 iteracji(ach) pętli zewnętrznej (i = 1…1)?",
     "image": "",
     "answers": [
@@ -6158,6 +6437,7 @@
     ]
   },
   {
+    "topic": "sortowanie",
     "question": "[Zad. dodatkowe – sortowanie] Sortowanie szybkie: wykonano podział (split z wykładu) tablicy [6, 28, 24, 27, 9, 17, 23] z piwotem = skrajnie prawy element (23). Jaki jest wynik podziału i pivotindex?",
     "image": "",
     "answers": [
@@ -6180,6 +6460,7 @@
     ]
   },
   {
+    "topic": "Dijkstra",
     "question": "[Zad. dodatkowe – Dijkstra] Graf skierowany ważony: A→B (1), A→E (5), B→A (9), B→C (8), C→D (6), C→B (2), D→C (2), D→A (1), E→C (6), E→B (5). Algorytm Dijkstry ze źródła A. Najkrótsze odległości d[B], d[C], d[D], d[E] to:",
     "image": "",
     "answers": [
@@ -6202,6 +6483,7 @@
     ]
   },
   {
+    "topic": "sortowanie",
     "question": "[Zad. dodatkowe – sortowanie] Tablica [21, 3, 14, 18, 4, 24, 27] jest sortowana rosnąco przez WYBIERANIE. Jak wygląda po 1 iteracji(ach) pętli zewnętrznej?",
     "image": "",
     "answers": [
@@ -6224,6 +6506,7 @@
     ]
   },
   {
+    "topic": "AVL",
     "question": "[Zad. dodatkowe – AVL] Do pustego drzewa AVL wstawiono kolejno: 7, 15, 11. Jakie rotacje wykonano i jak wygląda drzewo (PREORDER)?",
     "image": "",
     "answers": [
@@ -6246,6 +6529,7 @@
     ]
   },
   {
+    "topic": "DFS",
     "question": "[Zad. 9 – DFS] Proszę wypisać węzły grafu skierowanego G, reprezentowanego listą sąsiedztwa: A -> E; B -> F C D; C -> A; D -> C; E -> B; F -> B, w kolejności, w jakiej zostaną odwiedzone w trakcie wykonania algorytmu DFS. Dla każdego węzła podaj węzeł, z którego został odwiedzony. Start: węzeł F.",
     "image": "",
     "answers": [
@@ -6268,6 +6552,7 @@
     ]
   },
   {
+    "topic": "sortowanie",
     "question": "[Zad. dodatkowe – sortowanie] Tablica [6, 8, 24, 22, 19, 15, 20] jest sortowana rosnąco przez WYBIERANIE. Jak wygląda po 3 iteracji(ach) pętli zewnętrznej?",
     "image": "",
     "answers": [
@@ -6290,6 +6575,7 @@
     ]
   },
   {
+    "topic": "kopiec",
     "question": "[Zad. dodatkowe – kopiec] Tablicę [15, 13, 34, 22, 37, 39, 35, 30] zamieniono w kopiec typu maksimum operacją BUILD (top-down dla i = n/2 … 0). Wynik:",
     "image": "",
     "answers": [
@@ -6312,6 +6598,7 @@
     ]
   },
   {
+    "topic": "wyszukiwanie wzorca",
     "question": "[Zad. dodatkowe – wyszukiwanie wzorca] Algorytm naiwny: tekst o długości n = 15, wzorzec o długości m = 5. Ile przesunięć s zostanie sprawdzonych i jaka jest złożoność pesymistyczna?",
     "image": "",
     "answers": [
@@ -6334,6 +6621,7 @@
     ]
   },
   {
+    "topic": "AVL",
     "question": "[Zad. dodatkowe – AVL] Do pustego drzewa AVL wstawiono kolejno: 8, 4, 12, 2, 6, 5. Jakie rotacje wykonano i jak wygląda drzewo (PREORDER)?",
     "image": "",
     "answers": [
@@ -6356,6 +6644,7 @@
     ]
   },
   {
+    "topic": "kopiec",
     "question": "[Zad. dodatkowe – kopiec] Do kopca typu maksimum [39, 38, 22, 25, 18, 20, 17, 2] wstawiono (INSERT) wartość 53. Wynik:",
     "image": "",
     "answers": [
@@ -6378,6 +6667,7 @@
     ]
   },
   {
+    "topic": "sortowanie",
     "question": "[Zad. dodatkowe – sortowanie] Sortowanie szybkie: wykonano podział (split z wykładu) tablicy [5, 20, 22, 1, 10, 26, 9] z piwotem = skrajnie prawy element (9). Jaki jest wynik podziału i pivotindex?",
     "image": "",
     "answers": [
@@ -6400,6 +6690,7 @@
     ]
   },
   {
+    "topic": "Dijkstra",
     "question": "[Zad. dodatkowe – Dijkstra] Graf skierowany ważony: A→D (2), A→C (5), B→A (5), B→E (8), C→D (7), C→B (1), D→B (1), D→A (5), E→C (6), E→A (8). Algorytm Dijkstry ze źródła A. Najkrótsze odległości d[B], d[C], d[D], d[E] to:",
     "image": "",
     "answers": [
@@ -6422,6 +6713,7 @@
     ]
   },
   {
+    "topic": "BST",
     "question": "[Zad. 7 – BST] Które stwierdzenia o następniku węzła n w drzewie BST są prawdziwe?",
     "image": "",
     "answers": [

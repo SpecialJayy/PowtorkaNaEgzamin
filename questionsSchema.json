@@ -1,0 +1,80 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "questionsSchema.json",
+  "title": "Quiz questions",
+  "description": "Format pliku z pytaniami dla aplikacji quizowej (questionsAndAnswers.json). Plik to tablica pytań. Uwagi dla generatora: (1) treść pola 'question' musi być unikalna w całym pliku – aplikacja identyfikuje pytania po treści; (2) teksty odpowiedzi w obrębie jednego pytania muszą być unikalne; (3) co najmniej jedna odpowiedź musi być poprawna (pytania wielokrotnego wyboru są dozwolone); (4) wzory można zapisywać w LaTeX-u w ogranicznikach $...$, $$...$$, \\(...\\) lub \\[...\\] – w JSON-ie backslash trzeba podwoić; (5) 'topic' powinien mieć identyczny zapis dla wszystkich pytań z tego samego tematu (wielkość liter, myślniki, spacje), bo po nim pytania są grupowane.",
+  "type": "array",
+  "minItems": 1,
+  "items": { "$ref": "#/$defs/question" },
+  "$defs": {
+    "question": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["topic", "question", "image", "answers"],
+      "properties": {
+        "topic": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80,
+          "pattern": "\\S",
+          "description": "Temat pytania, np. 'BST', 'haszowanie', 'sortowanie'. Używany do grupowania i filtrowania pytań w aplikacji. Krótka nazwa, bez numeru zadania.",
+          "examples": ["BST", "kopiec", "kolejka FIFO", "złożoność operacji"]
+        },
+        "question": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S",
+          "description": "Treść pytania. Musi być unikalna w całym pliku."
+        },
+        "image": {
+          "type": "string",
+          "description": "Ścieżka względna lub URL obrazka do pytania. Pusty napis \"\" gdy pytanie nie ma obrazka.",
+          "default": ""
+        },
+        "answers": {
+          "type": "array",
+          "minItems": 2,
+          "items": { "$ref": "#/$defs/answer" },
+          "contains": {
+            "type": "object",
+            "properties": { "correct": { "const": true } },
+            "required": ["correct"]
+          },
+          "minContains": 1,
+          "description": "Lista odpowiedzi. Kolejność nie ma znaczenia – aplikacja ją losuje. Co najmniej jedna odpowiedź musi mieć correct: true, a teksty muszą być unikalne w obrębie pytania."
+        }
+      }
+    },
+    "answer": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["text", "correct"],
+      "properties": {
+        "text": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S",
+          "description": "Treść odpowiedzi. Unikalna w obrębie pytania."
+        },
+        "correct": {
+          "type": "boolean",
+          "description": "true jeśli odpowiedź jest poprawna."
+        }
+      }
+    }
+  },
+  "examples": [
+    [
+      {
+        "topic": "wyszukiwanie",
+        "question": "Algorytm wyszukiwania interpolacyjnego działa najefektywniej, gdy dane są:",
+        "image": "",
+        "answers": [
+          { "text": "posortowane i równomiernie rozłożone", "correct": true },
+          { "text": "losowe, nieposortowane", "correct": false },
+          { "text": "posortowane malejąco z dużą liczbą duplikatów", "correct": false }
+        ]
+      }
+    ]
+  ]
+}

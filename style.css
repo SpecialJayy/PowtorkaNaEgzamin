@@ -209,3 +209,118 @@ button:disabled {
 .attempt-item .stat {
     background-color: #1e1e1e;
 }
+
+/* ---------- panel tematów ---------- */
+
+.layout {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 1.5rem;
+    width: 100%;
+    padding: 1.5rem;
+    box-sizing: border-box;
+}
+
+.layout .container {
+    flex: 1 1 600px;
+    width: auto;
+}
+
+.topics-panel {
+    flex: 0 0 260px;
+    background-color: #1e1e1e;
+    padding: 1.2rem;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.5);
+    position: sticky;
+    top: 1.5rem;
+    max-height: calc(100vh - 3rem);
+    overflow-y: auto;
+    box-sizing: border-box;
+}
+
+.topics-panel h3 {
+    margin: 0 0 0.8rem;
+    color: #aaaaaa;
+    font-weight: 500;
+}
+
+.topics-actions {
+    display: flex;
+    gap: 0.5rem;
+    margin-bottom: 0.8rem;
+}
+
+.topics-actions .small-btn {
+    flex: 1;
+}
+
+.topics-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+}
+
+.topic-option {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background-color: #2c2c2c;
+    padding: 0.5rem 0.7rem;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.9rem;
+}
+
+.topic-option:hover {
+    background-color: #383838;
+}
+
+.topic-name {
+    flex: 1;
+}
+
+.topic-count {
+    color: #aaaaaa;
+    font-size: 0.8rem;
+    font-variant-numeric: tabular-nums;
+}
+
+.topics-hint {
+    font-size: 0.85rem;
+    color: #ffb74d;
+    margin: 0.8rem 0 0;
+}
+
+.topics-hint:empty {
+    display: none;
+}
+
+.question-topic {
+    display: inline-block;
+    font-size: 0.8rem;
+    color: #b39ddb;
+    background-color: #2c2c2c;
+    padding: 0.2rem 0.6rem;
+    border-radius: 6px;
+}
+
+#back-to-quiz-btn {
+    margin-bottom: 0.8rem;
+}
+
+@media (max-width: 900px) {
+    .layout {
+        flex-direction: column;
+        align-items: center;
+    }
+    .layout .container,
+    .topics-panel {
+        flex: none;
+        width: 100%;
+        max-width: 600px;
+        position: static;
+        max-height: none;
+    }
+}
